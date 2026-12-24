@@ -4,6 +4,8 @@ export default defineNuxtConfig({
 
   modules: ['@pinia/nuxt'],
 
+  css: ['~/assets/css/main.css'],
+
   components: [
     { path: '~/components/atoms', pathPrefix: false },
     { path: '~/components/molecules', pathPrefix: false },
