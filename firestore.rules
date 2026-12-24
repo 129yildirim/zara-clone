@@ -1,0 +1,50 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Kullanıcı profilleri: yalnızca kendi profilini okuyup yazabilir
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // Kullanıcı sepetleri: yalnızca kendi sepetini okuyup yazabilir
+    match /carts/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // Favoriler: yalnızca kendi favori dokümanını okuyup yazabilir
+    match /favorites/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // Adresler: doküman uid alanı mevcut kullanıcıya ait olmalı
+    match /addresses/{addressId} {
+      allow read, delete: if isSignedIn() && resource.data.uid == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.uid == request.auth.uid;
+      allow update: if isSignedIn()
+        && resource.data.uid == request.auth.uid
+        && request.resource.data.uid == request.auth.uid;
+    }
+
+    // Siparişler: kullanıcı kendi siparişlerini oluşturabilir ve okuyabilir
+    match /orders/{orderId} {
+      allow read: if isSignedIn() && resource.data.uid == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.uid == request.auth.uid;
+      allow update: if isSignedIn() && resource.data.uid == request.auth.uid;
+    }
+
+    // Ürün yorumları: herkes okuyabilir, yalnızca oturumlu kullanıcı kendi yorumunu yazabilir
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if isSignedIn() && resource.data.uid == request.auth.uid;
+    }
+  }
+}
