@@ -8,6 +8,7 @@ import {
   campaignsRouter,
   categoriesRouter,
 } from './routes/catalog';
+import { searchRouter } from './routes/search';
 import { sendError, sendSuccess } from './utils/responses';
 
 const app = express();
@@ -42,6 +43,7 @@ app.use('/api/categories', categoriesRouter);
 app.use('/api/brands', brandsRouter);
 app.use('/api/campaigns', campaignsRouter);
 app.use('/api/banners', bannersRouter);
+app.use('/api/search', searchRouter);
 
 app.use((_req: Request, res: Response) => {
   sendError(res, 404, 'İstenen API uç noktası bulunamadı.');
