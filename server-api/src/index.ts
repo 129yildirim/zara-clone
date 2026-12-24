@@ -1,6 +1,7 @@
 import express, { type NextFunction, type Request, type Response } from 'express';
 import cors from 'cors';
 import { catalogData } from './dataStore';
+import { productsRouter } from './routes/products';
 import { sendError, sendSuccess } from './utils/responses';
 
 const app = express();
@@ -29,6 +30,8 @@ app.get('/api/health', (_req: Request, res: Response) => {
     },
   });
 });
+
+app.use('/api/products', productsRouter);
 
 app.use((_req: Request, res: Response) => {
   sendError(res, 404, 'İstenen API uç noktası bulunamadı.');
