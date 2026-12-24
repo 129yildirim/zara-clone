@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <rect width="600" height="760" fill="#f1f3f5"/>
+  
+        <path d="M215 135 L268 115 Q300 138 332 115 L385 135 L445 265 L408 282 L372 195 L372 470 L228 470 L228 195 L192 282 L155 265 Z" fill="#4c5866"/>
+        <rect x="228" y="445" width="144" height="25" fill="#343e49"/>
+        <path d="M266 115 Q300 148 334 115" fill="none" stroke="#343e49" stroke-width="8"/>
+      
+  <text x="40" y="64" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#111111">WOMAN-KNITWEAR</text>
+</svg>

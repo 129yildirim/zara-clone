@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <rect width="600" height="760" fill="#f5f2ef"/>
+  
+        <path d="M250 110 L275 110 L282 165 L318 165 L325 110 L350 110 L368 245 L425 585 L175 585 L232 245 Z" fill="#473328"/>
+        <path d="M250 245 Q300 262 350 245" fill="none" stroke="#312119" stroke-width="2.5"/>
+        <path d="M235 360 L215 585 M365 360 L385 585" stroke="#312119" stroke-width="1.5" opacity="0.6"/>
+      
+  <text x="40" y="64" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#111111">WOMAN-BLAZERS</text>
+</svg>

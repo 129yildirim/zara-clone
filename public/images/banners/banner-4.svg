@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#202428"/>
+  <rect x="920" y="90" width="560" height="720" fill="#343b42"/>
+  <circle cx="1200" cy="360" r="160" fill="#202428" opacity="0.35"/>
+  <line x1="120" y1="120" x2="1480" y2="120" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="120" y1="780" x2="1480" y2="780" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="120" y="420" font-family="Georgia, serif" font-size="76" letter-spacing="8" fill="#ffffff">MAN EDITION</text>
+  <text x="124" y="478" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="6" fill="#ffffff" opacity="0.72">STRUCTURED OUTERWEAR</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <defs>
+    <radialGradient id="studio" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f3ee"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#studio)"/>
+  <line x1="40" y1="40" x2="560" y2="40" stroke="#e2e2e2" stroke-width="1"/>
+  <line x1="40" y1="720" x2="560" y2="720" stroke="#e2e2e2" stroke-width="1"/>
+  
+        <path d="M220 120 L270 105 L300 135 L330 105 L380 120 L435 205 L402 225 L376 175 L395 585 L205 585 L224 175 L198 225 L165 205 Z" fill="#b69066"/>
+        <path d="M270 105 L300 230 L330 105" fill="none" stroke="#926f48" stroke-width="3"/>
+        <line x1="300" y1="230" x2="300" y2="585" stroke="#926f48" stroke-width="2"/>
+        <circle cx="286" cy="285" r="4" fill="#5a432b"/>
+        <circle cx="286" cy="345" r="4" fill="#5a432b"/>
+        <circle cx="286" cy="405" r="4" fill="#5a432b"/>
+      
+  <text x="44" y="704" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#777777">ZARÉ STUDIO · COAT / CAMEL</text>
+</svg>
