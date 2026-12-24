@@ -2,7 +2,7 @@ import { reactive } from 'vue';
 
 export type FieldRule<T> = (value: T) => string | true;
 
-export function useFormValidation<TForm extends Record<string, string | boolean | number>>(
+export function useFormValidation<TForm extends object>(
   initialErrors?: Partial<Record<keyof TForm, string>>,
 ) {
   const errors = reactive<Record<string, string>>({ ...(initialErrors as Record<string, string>) });
