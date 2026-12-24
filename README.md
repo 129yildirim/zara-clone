@@ -1,75 +1,59 @@
-# Nuxt Minimal Starter
+# ZARÉ — Zara E-Ticaret Ön Yüz Klonu (`zara-clone`)
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Web Programlama Dersi Dönem Projesi kapsamında **Nuxt 4 (Vue 3 Composition API + TypeScript strict)**, **Pinia**, **Atomic Design**, **Express JSON API** ve **Firebase (Auth + Firestore)** kullanılarak geliştirilmiş minimalist yüksek moda e-ticaret ön yüz klonudur.
 
-## Setup
-
-Make sure to install dependencies:
+## Kurulum ve Çalıştırma
 
 ```bash
-# npm
+# 1. Bağımlılıkları yükleyin
 npm install
 
-# pnpm
-pnpm install
+# 2. Ortam değişkenlerini hazırlayın (.env.example şablonundan)
+cp .env.example .env
 
-# yarn
-yarn install
+# 3. Yerel Express API sunucusunu başlatın (Port 3001)
+npm run api
 
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+# 4. Nuxt geliştirme sunucusunu başlatın (Port 3000)
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
-
-Build the application for production:
+### Üretim ve Statik Derleme
 
 ```bash
-# npm
+npm run typecheck
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+npm run generate
 ```
 
-Locally preview production build:
+## Sayfa ve Render Stratejisi Tablosu (`routeRules`)
 
-```bash
-# npm
-npm run preview
+| Rota | Render Modu | Açıklama |
+| --- | --- | --- |
+| `/` | `ssr: true` | Ana sayfa (Hero, editöryal kategoriler, öne çıkanlar) |
+| `/category/[slug]` | `ssr: true` | Kategori listeleme, filtreleme, sıralama ve sayfalama |
+| `/product/[id]` | `ssr: true` | Ürün detay, varyant seçimi, yorumlar ve benzer ürünler |
+| `/search` | `ssr: true` | Tam metin katalog araması ve filtreleme |
+| `/brands`, `/brands/[slug]` | `ssr: true` | Marka ve kapsül koleksiyon sayfaları |
+| `/campaigns`, `/campaigns/[slug]` | `ssr: true` | Kampanya ve Special Prices sayfaları |
+| `/about` | `prerender: true` | Hakkımızda (SSG) |
+| `/faq` | `prerender: true` | Sıkça Sorulan Sorular (SSG) |
+| `/contact` | `prerender: true` | İletişim formu (SSG) |
+| `/privacy`, `/returns`, `/terms` | `prerender: true` | Yasal bilgilendirme sayfaları (SSG) |
+| `/cart` | `ssr: false` | Alışveriş sepeti (CSR) |
+| `/checkout`, `/checkout/success` | `ssr: false` | Çok adımlı ödeme simülasyonu ve onay (CSR) |
+| `/favorites` | `ssr: false` | Favori ürünler listesi (CSR) |
+| `/login`, `/register`, `/forgot-password` | `ssr: false` | Kimlik doğrulama sayfaları (CSR) |
+| `/account/**` | `ssr: false` | Profil, siparişler, adresler, favoriler, değerlendirmeler (CSR) |
 
-# pnpm
-pnpm preview
+## Express API Uç Noktaları (`http://localhost:3001/api`)
 
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+- `GET /api/health`
+- `GET /api/products` (filtre: `category`, `brand`, `gender`, `q`, `minPrice`, `maxPrice`, `size`, `color`, `isNew`, `onSale`; sıralama: `sort`; sayfalama: `page`, `limit`)
+- `GET /api/products/:id`
+- `GET /api/products/:id/related`
+- `GET /api/categories`, `GET /api/categories/:slug`, `GET /api/categories/:slug/products`
+- `GET /api/brands`, `GET /api/brands/:slug`, `GET /api/brands/:slug/products`
+- `GET /api/campaigns`, `GET /api/campaigns/:slug`
+- `GET /api/banners`
+- `GET /api/search`, `GET /api/search/suggestions`
