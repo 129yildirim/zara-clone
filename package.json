@@ -7,7 +7,9 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "api": "tsx server-api/src/index.ts",
+    "typecheck": "nuxi typecheck"
   },
   "dependencies": {
     "@lucide/vue": "^1.96.0",
@@ -23,6 +25,8 @@
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.6"
+    "@types/express": "^5.0.6",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.4"
   }
 }

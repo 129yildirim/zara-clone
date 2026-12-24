@@ -4,6 +4,27 @@ export default defineNuxtConfig({
 
   modules: ['@pinia/nuxt'],
 
+  components: [
+    { path: '~/components/atoms', pathPrefix: false },
+    { path: '~/components/molecules', pathPrefix: false },
+    { path: '~/components/organisms', pathPrefix: false },
+  ],
+
+  app: {
+    head: {
+      htmlAttrs: { lang: 'tr' },
+      titleTemplate: '%s | ZARÉ',
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'description', content: 'ZARÉ — Minimalist yüksek moda, yeni sezon kadın, erkek ve aksesuar koleksiyonları.' }
+      ],
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }
+      ]
+    }
+  },
+
   typescript: {
     strict: true,
     typeCheck: true
