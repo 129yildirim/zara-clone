@@ -1,0 +1,82 @@
+[
+  {
+    "id": "brand-1",
+    "slug": "zare-studio",
+    "name": "ZARÉ STUDIO",
+    "tagline": "Yüksek terzilik ve sezonun imza silüetleri.",
+    "description": "Sınırlı sayıda üretilen koleksiyon; rafine İtalyan kumaşları, heykelsi oranlar ve zamansız monokrom tonlarla hazırlanır.",
+    "editorialNote": "Sonbahar / Kış Editöryal Seçkisi",
+    "coverImage": "/images/brands/zare-studio.svg",
+    "productCount": 16
+  },
+  {
+    "id": "brand-2",
+    "slug": "atelier-noir",
+    "name": "ATELIER NOIR",
+    "tagline": "Siyahın en yalın ve geceye dönük yorumu.",
+    "description": "Akşam davetleri ve minimalist şehir hayatı için tasarlanan ipek, saten ve ince yün parçalar.",
+    "editorialNote": "Monokrom Gece Kapsülü",
+    "coverImage": "/images/brands/atelier-noir.svg",
+    "productCount": 14
+  },
+  {
+    "id": "brand-3",
+    "slug": "srpls-edit",
+    "name": "SRPLS EDIT",
+    "tagline": "Fonksiyonel detaylar ve modern üniforma estetiği.",
+    "description": "Çok cepli kargo oranları, ağır gramajlı gabardin dokular ve şehirli utility silüetler.",
+    "editorialNote": "Utility Kapsül 09",
+    "coverImage": "/images/brands/srpls-edit.svg",
+    "productCount": 13
+  },
+  {
+    "id": "brand-4",
+    "slug": "linen-archive",
+    "name": "LINEN ARCHIVE",
+    "tagline": "Doğal lifler, ekru palet ve akışkan formlar.",
+    "description": "Avrupa keteni ve organik pamuk karışımlarından oluşan hafif, nefes alabilen gardırop klasikleri.",
+    "editorialNote": "Doğal Lif Serisi",
+    "coverImage": "/images/brands/linen-archive.svg",
+    "productCount": 13
+  },
+  {
+    "id": "brand-5",
+    "slug": "monolith-tailoring",
+    "name": "MONOLITH TAILORING",
+    "tagline": "Mimari omuzlar ve net kesimli takım elbiseler.",
+    "description": "Ofisten galeri açılışına uzanan kesintisiz bir duruş için geliştirilmiş yüksek yoğunluklu dokumalar.",
+    "editorialNote": "Modern Terzilik",
+    "coverImage": "/images/brands/monolith-tailoring.svg",
+    "productCount": 14
+  },
+  {
+    "id": "brand-6",
+    "slug": "urban-minimal",
+    "name": "URBAN MINIMAL",
+    "tagline": "Günlük şehir temposu için sessiz lüks.",
+    "description": "Katmanlamaya uygun trikolar, teknik trençkotlar ve rahat kalıp denim parçalar.",
+    "editorialNote": "Şehir Katmanları",
+    "coverImage": "/images/brands/urban-minimal.svg",
+    "productCount": 14
+  },
+  {
+    "id": "brand-7",
+    "slug": "leather-craft",
+    "name": "LEATHER CRAFT",
+    "tagline": "Doğal tabaklanmış deri botlar ve el işçiliği çantalar.",
+    "description": "Zamana dayanıklı hakiki deri ayakkabılar, kemerler ve minimalist geometrik çantalar.",
+    "editorialNote": "Deri Atölyesi",
+    "coverImage": "/images/brands/leather-craft.svg",
+    "productCount": 12
+  },
+  {
+    "id": "brand-8",
+    "slug": "essentials-lab",
+    "name": "ESSENTIALS LAB",
+    "tagline": "Her sezonun vazgeçilmez temel dokuları.",
+    "description": "Supima pamuk tişörtler, merinos trikolar ve yüksek gramajlı temel kapsül parçaları.",
+    "editorialNote": "Temel Gardırop",
+    "coverImage": "/images/brands/essentials-lab.svg",
+    "productCount": 12
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ban-1",
+    "title": "AUTUMN / WINTER",
+    "subtitle": "Mimari silüetler, yün dokular ve yüksek terzilik anlayışıyla yeni sezon kadın koleksiyonu.",
+    "eyebrow": "YENİ SEZON · KADIN",
+    "ctaLabel": "KOLEKSİYONU KEŞFET",
+    "ctaLink": "/category/woman-coats",
+    "image": "/images/banners/banner-1.svg",
+    "mobileImage": "/images/banners/banner-1.svg",
+    "theme": "dark",
+    "placement": "hero",
+    "order": 1
+  },
+  {
+    "id": "ban-2",
+    "title": "ATELIER NOIR",
+    "subtitle": "Siyahın en saf formuyla tasarlanmış akşam elbiseleri ve keskin blazer ceketler.",
+    "eyebrow": "SINIRLI EDİSYON",
+    "ctaLabel": "ATELIER NOIR'A GİT",
+    "ctaLink": "/brands/atelier-noir",
+    "image": "/images/banners/banner-2.svg",
+    "mobileImage": "/images/banners/banner-2.svg",
+    "theme": "dark",
+    "placement": "hero",
+    "order": 2
+  },
+  {
+    "id": "ban-3",
+    "title": "LINEN ARCHIVE",
+    "subtitle": "Ekru ve taş tonlarında doğal liflerden üretilen akışkan gardırop klasikleri.",
+    "eyebrow": "SÜRDÜRÜLEBİLİR SEÇKİ",
+    "ctaLabel": "PARÇALARI İNCELE",
+    "ctaLink": "/brands/linen-archive",
+    "image": "/images/banners/banner-3.svg",
+    "mobileImage": "/images/banners/banner-3.svg",
+    "theme": "light",
+    "placement": "hero",
+    "order": 3
+  },
+  {
+    "id": "ban-4",
+    "title": "MAN EDITION",
+    "subtitle": "Teknik dış giyim, merinos trikolar ve relaxed fit denim modelleri.",
+    "eyebrow": "ERKEK KOLEKSİYONU",
+    "ctaLabel": "ERKEK KATEGORİSİ",
+    "ctaLink": "/category/man-outerwear",
+    "image": "/images/banners/banner-4.svg",
+    "mobileImage": "/images/banners/banner-4.svg",
+    "theme": "dark",
+    "placement": "editorial",
+    "order": 4
+  },
+  {
+    "id": "ban-5",
+    "title": "LEATHER & OBJECTS",
+    "subtitle": "El işçiliği deri botlar, geometrik omuz çantaları ve sezon aksesuarları.",
+    "eyebrow": "AKSESUAR EDİTİ",
+    "ctaLabel": "AKSESUARLARA BAK",
+    "ctaLink": "/category/bags-accessories",
+    "image": "/images/banners/banner-5.svg",
+    "mobileImage": "/images/banners/banner-5.svg",
+    "theme": "light",
+    "placement": "editorial",
+    "order": 5
+  },
+  {
+    "id": "ban-6",
+    "title": "SPECIAL PRICES",
+    "subtitle": "Seçili kaban, blazer, triko ve ayakkabılarda %40'a varan sezon avantajları.",
+    "eyebrow": "KAMPANYA",
+    "ctaLabel": "KAMPANYALARI GÖR",
+    "ctaLink": "/campaigns",
+    "image": "/images/banners/banner-6.svg",
+    "mobileImage": "/images/banners/banner-6.svg",
+    "theme": "dark",
+    "placement": "strip",
+    "order": 6
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "camp-1",
+    "slug": "winter-tailoring",
+    "title": "KIŞ TERZİLİĞİ SEÇKİSİ",
+    "subtitle": "Yün kabanlar, keskin blazerlar ve soğuk hava katmanları.",
+    "description": "Soğuk ayların mimari silüetlerini keşfedin. Seçili kış terziliği ve yün dış giyim parçalarında %30'a varan özel fırsatlar.",
+    "badge": "EDİTÖRYAL KAMPANYA",
+    "discountLabel": "%30'A VARAN İNDİRİM",
+    "bannerImage": "/images/campaigns/winter-tailoring.svg",
+    "startsAt": "2026-11-01T00:00:00Z",
+    "endsAt": "2027-01-31T23:59:59Z",
+    "featuredProductIds": ["prod-001", "prod-002", "prod-003", "prod-023", "prod-024", "prod-050", "prod-051", "prod-052"]
+  },
+  {
+    "id": "camp-2",
+    "slug": "monochrome-evening",
+    "title": "MONOKROM GECE KAPSÜLÜ",
+    "subtitle": "Saten elbiseler, ipek dokular ve siyah blazer seçkisi.",
+    "description": "Atelier Noir imzalı gece silüetleriyle yalın ve çarpıcı bir görünüm oluşturun.",
+    "badge": "SINIRLI KOLEKSİYON",
+    "discountLabel": "ÖZEL FİYATLAR",
+    "bannerImage": "/images/campaigns/monochrome-evening.svg",
+    "startsAt": "2026-11-15T00:00:00Z",
+    "endsAt": "2027-02-15T23:59:59Z",
+    "featuredProductIds": ["prod-013", "prod-014", "prod-015", "prod-025", "prod-026", "prod-085", "prod-086"]
+  },
+  {
+    "id": "camp-3",
+    "slug": "archive-linen",
+    "title": "ARŞİV KETEN & DOĞAL LİFLER",
+    "subtitle": "Nefes alabilen ekru gömlekler ve akışkan pantolonlar.",
+    "description": "Sürdürülebilir üretim standartlarıyla hazırlanan keten ve organik pamuk kapsülü.",
+    "badge": "DOĞAL LİF",
+    "discountLabel": "%20 ARŞİV İNDİRİMİ",
+    "bannerImage": "/images/campaigns/archive-linen.svg",
+    "startsAt": "2026-10-01T00:00:00Z",
+    "endsAt": "2027-03-01T23:59:59Z",
+    "featuredProductIds": ["prod-041", "prod-042", "prod-059", "prod-060", "prod-061", "prod-068", "prod-069"]
+  },
+  {
+    "id": "camp-4",
+    "slug": "special-prices",
+    "title": "SPECIAL PRICES — SEZON ARŞİVİ",
+    "subtitle": "Seçili ürünlerde kaçırılmayacak sezon sonu avantajları.",
+    "description": "Kadın, erkek, ayakkabı ve çanta kategorilerinde seçili sezon parçaları özel fiyatlarla.",
+    "badge": "SPECIAL PRICES",
+    "discountLabel": "%40'A VARAN İNDİRİM",
+    "bannerImage": "/images/campaigns/special-prices.svg",
+    "startsAt": "2026-12-01T00:00:00Z",
+    "endsAt": "2027-01-20T23:59:59Z",
+    "featuredProductIds": ["prod-004", "prod-016", "prod-032", "prod-043", "prod-053", "prod-077", "prod-087", "prod-093"]
+  }
+]
