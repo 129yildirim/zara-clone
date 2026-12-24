@@ -51,8 +51,10 @@ export default defineNuxtConfig({
     '/category/**': { ssr: true },
     '/product/**': { ssr: true },
     '/search': { ssr: true },
+    '/brands': { ssr: true },
     '/brands/**': { ssr: true },
     '/campaigns': { ssr: true },
+    '/campaigns/**': { ssr: true },
 
     // SSG / Statik HTML (Prerender - en az 4 sayfa)
     '/about': { prerender: true },
@@ -65,7 +67,12 @@ export default defineNuxtConfig({
     // CSR (Sadece istemci tarafında - en az 2 sayfa)
     '/cart': { ssr: false },
     '/checkout': { ssr: false },
+    '/checkout/**': { ssr: false },
+    '/account': { ssr: false },
     '/account/**': { ssr: false },
     '/favorites': { ssr: false },
+    '/login': { ssr: false },
+    '/register': { ssr: false },
+    '/forgot-password': { ssr: false },
   }
 })
