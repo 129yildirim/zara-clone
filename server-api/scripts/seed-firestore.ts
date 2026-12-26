@@ -1,20 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { getAuth } from 'firebase-admin/auth';
-import type { DocumentData } from 'firebase-admin/firestore';
-import type { Banner, Brand, Campaign, Category, Product } from '../../app/types/product';
 import { firebaseCatalogDb } from '../src/firebaseAdmin';
-
-interface SeedCollection {
-  collectionName: string;
-  fileName: string;
-  records: Array<Product | Category | Brand | Campaign | Banner>;
-}
-
-function readJson<T>(fileName: string): T {
-  const path = join(process.cwd(), 'server-api', 'data', fileName);
-  return JSON.parse(readFileSync(path, 'utf8')) as T;
-}
 
 async function seedFirestore(): Promise<void> {
   if (!firebaseCatalogDb) {
@@ -22,30 +9,6 @@ async function seedFirestore(): Promise<void> {
       'Firebase Admin kimlik bilgisi bulunamadı. .env içine FIREBASE_SERVICE_ACCOUNT_PATH ekleyin.',
     );
   }
-
-  const collections: SeedCollection[] = [
-    { collectionName: 'products', fileName: 'products.json', records: readJson<Product[]>('products.json') },
-    { collectionName: 'categories', fileName: 'categories.json', records: readJson<Category[]>('categories.json') },
-    { collectionName: 'brands', fileName: 'brands.json', records: readJson<Brand[]>('brands.json') },
-    { collectionName: 'campaigns', fileName: 'campaigns.json', records: readJson<Campaign[]>('campaigns.json') },
-    { collectionName: 'banners', fileName: 'banners.json', records: readJson<Banner[]>('banners.json') },
-  ];
-
-  const batch = firebaseCatalogDb.batch();
-  let total = 0;
-  for (const collection of collections) {
-    for (const record of collection.records) {
-      batch.set(
-        firebaseCatalogDb.collection(collection.collectionName).doc(record.id),
-        record as unknown as DocumentData,
-      );
-      total += 1;
-    }
-    console.log(`${collection.collectionName}: ${collection.records.length} kayıt hazırlandı (${collection.fileName})`);
-  }
-
-  await batch.commit();
-  console.log(`${total} katalog kaydı Firebase Firestore'a aktarıldı.`);
 
   const demoEmail = 'demo@zare.studio';
   const demoPassword = 'Demo1234!';

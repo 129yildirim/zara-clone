@@ -24,7 +24,7 @@ Express API `http://localhost:3001` üzerinde çalışırken ikinci terminalde:
 npm run dev
 ```
 
-Nuxt arayüzü `http://localhost:3000` adresindedir. API sağlığını `http://localhost:3001/api/health` ile kontrol edebilirsiniz. `data.catalogSource` değeri `local-json` ise yerel JSON verisi kullanılmaktadır.
+Nuxt arayüzü `http://localhost:3000` adresindedir. API sağlığını `http://localhost:3001/api/health` ile kontrol edebilirsiniz. Katalog ve görseller daima projedeki `server-api/data/*.json` ile `public/images/` dosyalarından gelir; Firebase bunları saklamaz veya değiştirmez.
 
 ## Kendi Firebase projenizi bağlama (isteğe bağlı)
 
@@ -58,7 +58,7 @@ npm run api
 npm run dev
 ```
 
-Firebase yapılandırması yoksa istemci Firebase özellikleri kapalı kalır, API katalog için yerel JSON dosyalarını kullanır. Firebase bağlamak mevcut demo akışlarını Firebase Auth/Firestore'a yönlendirir.
+Firebase yapılandırması yoksa istemci Firebase özellikleri kapalı kalır; kullanıcıya özel veriler yerel demo davranışıyla çalışır. Firebase bağlandığında yalnızca hesap, sepet, favoriler, adresler, siparişler ve yorumlar Firebase Auth/Firestore'a gider. Katalog, kampanya ve banner verisi JSON dosyalarından okunur ve görseller `public/images/` içinden sunulur.
 
 ### Firestore örnek verisini yükleme (isteğe bağlı)
 
@@ -68,7 +68,7 @@ Firebase yapılandırması yoksa istemci Firebase özellikleri kapalı kalır, A
 npm run seed:firestore
 ```
 
-Komut katalog koleksiyonlarını ve demo kullanıcı/verilerini Firestore'a yazar; aynı kimlikli kayıtları günceller. Demo giriş bilgileri `demo@zare.studio` / `Demo1234!` şeklindedir. Bu hesap yalnızca kendi test Firebase projenizde oluşturulur; üretim veya hassas veriler için kullanmayın. Seed sonrasında `npm run api` sürecini yeniden başlatın. API sağlık yanıtındaki `data.catalogSource` alanı `firebase` olmalıdır.
+Komut demo kullanıcı/verilerini Firestore'a yazar; aynı kimlikli kullanıcıya özel kayıtları günceller. Katalog koleksiyonlarına dokunmaz. Demo giriş bilgileri `demo@zare.studio` / `Demo1234!` şeklindedir. Bu hesap yalnızca kendi test Firebase projenizde oluşturulur; üretim veya hassas veriler için kullanmayın. Seed sonrasında `npm run api` sürecini yeniden başlatın.
 
 ## Komutlar
 
@@ -106,7 +106,7 @@ Sayfa render kuralları `nuxt.config.ts` içinde tanımlıdır.
 
 Nuxt uygulama kaynakları `app/` altındadır. Atomic Design bileşenleri `app/components/atoms`, `molecules` ve `organisms` altında; sayfalar, layout'lar, store'lar, composable'lar, middleware ve ortak tipler ilgili `app/` alt dizinlerindedir. Firebase istemci kurulumu `app/plugins/firebase.client.ts` içindedir.
 
-Express API `server-api/src/` altında proje tarafından yazılmış TypeScript uygulamasıdır. Katalog varsayılan olarak `server-api/data/` içindeki JSON dosyalarından okunur. API ürün listeleme/detay/benzer ürünler, kategori, marka, kampanya, banner, arama ve öneri rotaları sağlar. Gerçek ödeme, kargo veya stok sağlayıcısı kullanılmaz.
+Express API `server-api/src/` altında proje tarafından yazılmış TypeScript uygulamasıdır. Katalog daima `server-api/data/` içindeki JSON dosyalarından okunur; ürün fotoğrafları `public/images/` içindeki statik varlıklardır. API ürün listeleme/detay/benzer ürünler, kategori, marka, kampanya, banner, arama ve öneri rotaları sağlar. Gerçek ödeme, kargo veya stok sağlayıcısı kullanılmaz.
 
 Firestore güvenlik kuralları `firestore.rules` dosyasındadır. Kuralları kendi Firebase projenize dağıtmadan önce okuyup test edin. Admin SDK service account anahtarı güvenlik kurallarını aşabilir; bu anahtarı yalnızca güvenilir sunucu ortamında saklayın.
 

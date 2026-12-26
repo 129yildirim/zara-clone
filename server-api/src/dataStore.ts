@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Banner, Brand, Campaign, Category, Product } from '../../app/types/product';
-import { firebaseCatalogDb } from './firebaseAdmin';
 
 function readJson<T>(fileName: string): T {
   const filePath = join(process.cwd(), 'server-api', 'data', fileName);
@@ -9,28 +8,21 @@ function readJson<T>(fileName: string): T {
   return JSON.parse(raw) as T;
 }
 
-async function readCollection<T>(collectionName: string, fileName: string): Promise<T[]> {
-  if (!firebaseCatalogDb) return readJson<T[]>(fileName);
-
-  const snapshot = await firebaseCatalogDb.collection(collectionName).get();
-  return snapshot.docs.map((document) => document.data() as T);
-}
-
 export const catalogData = {
-  source: firebaseCatalogDb ? 'firebase' : 'local-json',
-  getProducts(): Promise<Product[]> {
-    return readCollection<Product>('products', 'products.json');
+  source: 'local-json',
+  async getProducts(): Promise<Product[]> {
+    return readJson<Product[]>('products.json');
   },
-  getCategories(): Promise<Category[]> {
-    return readCollection<Category>('categories', 'categories.json');
+  async getCategories(): Promise<Category[]> {
+    return readJson<Category[]>('categories.json');
   },
-  getBrands(): Promise<Brand[]> {
-    return readCollection<Brand>('brands', 'brands.json');
+  async getBrands(): Promise<Brand[]> {
+    return readJson<Brand[]>('brands.json');
   },
-  getCampaigns(): Promise<Campaign[]> {
-    return readCollection<Campaign>('campaigns', 'campaigns.json');
+  async getCampaigns(): Promise<Campaign[]> {
+    return readJson<Campaign[]>('campaigns.json');
   },
-  getBanners(): Promise<Banner[]> {
-    return readCollection<Banner>('banners', 'banners.json');
+  async getBanners(): Promise<Banner[]> {
+    return readJson<Banner[]>('banners.json');
   },
 };
