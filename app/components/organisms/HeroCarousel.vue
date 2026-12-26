@@ -156,7 +156,7 @@ onUnmounted(() => {
 .z-hero__wordmark {
   position: absolute;
   z-index: 2;
-  top: 50%;
+  top: 56%;
   left: 67%;
   transform: translateY(-50%) scaleX(.78);
   transform-origin: left center;
