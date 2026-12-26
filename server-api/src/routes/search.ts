@@ -1,20 +1,20 @@
 import { Router, type Request, type Response } from 'express';
 import { catalogData } from '../dataStore';
-import type { SearchSuggestion } from '../../app/types/api';
+import type { SearchSuggestion } from '../../../app/types/api';
 import { filterAndPaginateProducts, parseProductQuery } from '../utils/productQuery';
 import { sendSuccess } from '../utils/responses';
 
 export const searchRouter = Router();
 
 // GET /api/search
-searchRouter.get('/', (req: Request, res: Response) => {
+searchRouter.get('/', async (req: Request, res: Response) => {
   const params = parseProductQuery(req.query as Record<string, unknown>);
-  const paginated = filterAndPaginateProducts(catalogData.getProducts(), params);
+  const paginated = filterAndPaginateProducts(await catalogData.getProducts(), params);
   res.status(200).json(paginated);
 });
 
 // GET /api/search/suggestions?q=...
-searchRouter.get('/suggestions', (req: Request, res: Response) => {
+searchRouter.get('/suggestions', async (req: Request, res: Response) => {
   const raw = typeof req.query.q === 'string' ? req.query.q.trim().toLowerCase() : '';
   if (!raw) {
     sendSuccess(res, [] as SearchSuggestion[]);
@@ -23,7 +23,7 @@ searchRouter.get('/suggestions', (req: Request, res: Response) => {
 
   const suggestions: SearchSuggestion[] = [];
 
-  for (const cat of catalogData.getCategories()) {
+  for (const cat of await catalogData.getCategories()) {
     if (cat.name.toLowerCase().includes(raw) || cat.slug.includes(raw)) {
       suggestions.push({
         id: cat.id,
@@ -35,7 +35,7 @@ searchRouter.get('/suggestions', (req: Request, res: Response) => {
     }
   }
 
-  for (const brand of catalogData.getBrands()) {
+  for (const brand of await catalogData.getBrands()) {
     if (brand.name.toLowerCase().includes(raw) || brand.slug.includes(raw)) {
       suggestions.push({
         id: brand.id,
@@ -47,7 +47,7 @@ searchRouter.get('/suggestions', (req: Request, res: Response) => {
     }
   }
 
-  for (const prod of catalogData.getProducts()) {
+  for (const prod of await catalogData.getProducts()) {
     if (
       prod.title.toLowerCase().includes(raw) ||
       prod.categoryName.toLowerCase().includes(raw) ||

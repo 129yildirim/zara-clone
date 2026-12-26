@@ -164,7 +164,7 @@ export const useCartStore = defineStore('cart', {
           slug: product.slug,
           referenceCode: product.referenceCode,
           title: product.title,
-          image: color?.image ?? product.images[0] ?? '/images/products/coat-black.svg',
+          image: color?.image ?? product.images[0] ?? '/images/editorial/woman-coat-01.jpg',
           price: product.price,
           ...(product.originalPrice ? { originalPrice: product.originalPrice } : {}),
           colorName: color?.name ?? colorName,

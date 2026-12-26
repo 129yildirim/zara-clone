@@ -23,13 +23,16 @@ app.use(
 );
 app.use(express.json());
 
-app.get('/api/health', (_req: Request, res: Response) => {
-  const products = catalogData.getProducts();
-  const categories = catalogData.getCategories();
-  const brands = catalogData.getBrands();
+app.get('/api/health', async (_req: Request, res: Response) => {
+  const [products, categories, brands] = await Promise.all([
+    catalogData.getProducts(),
+    catalogData.getCategories(),
+    catalogData.getBrands(),
+  ]);
   sendSuccess(res, {
     status: 'ok',
     service: 'zare-catalog-api',
+    catalogSource: catalogData.source,
     counts: {
       products: products.length,
       categories: categories.length,

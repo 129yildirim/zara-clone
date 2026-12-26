@@ -14,14 +14,13 @@ function getParam(value: string | string[] | undefined): string {
 }
 
 // Categories
-categoriesRouter.get('/', (_req: Request, res: Response) => {
-  sendSuccess(res, catalogData.getCategories());
+categoriesRouter.get('/', async (_req: Request, res: Response) => {
+  sendSuccess(res, await catalogData.getCategories());
 });
 
-categoriesRouter.get('/:slug', (req: Request, res: Response) => {
+categoriesRouter.get('/:slug', async (req: Request, res: Response) => {
   const slug = getParam(req.params.slug).toLowerCase();
-  const category = catalogData
-    .getCategories()
+  const category = (await catalogData.getCategories())
     .find((c) => c.slug.toLowerCase() === slug);
 
   if (!category) {
@@ -32,10 +31,9 @@ categoriesRouter.get('/:slug', (req: Request, res: Response) => {
   sendSuccess(res, category);
 });
 
-categoriesRouter.get('/:slug/products', (req: Request, res: Response) => {
+categoriesRouter.get('/:slug/products', async (req: Request, res: Response) => {
   const slug = getParam(req.params.slug).toLowerCase();
-  const category = catalogData
-    .getCategories()
+  const category = (await catalogData.getCategories())
     .find((c) => c.slug.toLowerCase() === slug);
 
   if (!category) {
@@ -44,19 +42,18 @@ categoriesRouter.get('/:slug/products', (req: Request, res: Response) => {
   }
 
   const params = parseProductQuery(req.query as Record<string, unknown>, category.slug);
-  const paginated = filterAndPaginateProducts(catalogData.getProducts(), params);
+  const paginated = filterAndPaginateProducts(await catalogData.getProducts(), params);
   res.status(200).json(paginated);
 });
 
 // Brands
-brandsRouter.get('/', (_req: Request, res: Response) => {
-  sendSuccess(res, catalogData.getBrands());
+brandsRouter.get('/', async (_req: Request, res: Response) => {
+  sendSuccess(res, await catalogData.getBrands());
 });
 
-brandsRouter.get('/:slug', (req: Request, res: Response) => {
+brandsRouter.get('/:slug', async (req: Request, res: Response) => {
   const slug = getParam(req.params.slug).toLowerCase();
-  const brand = catalogData
-    .getBrands()
+  const brand = (await catalogData.getBrands())
     .find((b) => b.slug.toLowerCase() === slug);
 
   if (!brand) {
@@ -67,10 +64,9 @@ brandsRouter.get('/:slug', (req: Request, res: Response) => {
   sendSuccess(res, brand);
 });
 
-brandsRouter.get('/:slug/products', (req: Request, res: Response) => {
+brandsRouter.get('/:slug/products', async (req: Request, res: Response) => {
   const slug = getParam(req.params.slug).toLowerCase();
-  const brand = catalogData
-    .getBrands()
+  const brand = (await catalogData.getBrands())
     .find((b) => b.slug.toLowerCase() === slug);
 
   if (!brand) {
@@ -79,19 +75,18 @@ brandsRouter.get('/:slug/products', (req: Request, res: Response) => {
   }
 
   const params = parseProductQuery(req.query as Record<string, unknown>, undefined, brand.slug);
-  const paginated = filterAndPaginateProducts(catalogData.getProducts(), params);
+  const paginated = filterAndPaginateProducts(await catalogData.getProducts(), params);
   res.status(200).json(paginated);
 });
 
 // Campaigns
-campaignsRouter.get('/', (_req: Request, res: Response) => {
-  sendSuccess(res, catalogData.getCampaigns());
+campaignsRouter.get('/', async (_req: Request, res: Response) => {
+  sendSuccess(res, await catalogData.getCampaigns());
 });
 
-campaignsRouter.get('/:slug', (req: Request, res: Response) => {
+campaignsRouter.get('/:slug', async (req: Request, res: Response) => {
   const slug = getParam(req.params.slug).toLowerCase();
-  const campaign = catalogData
-    .getCampaigns()
+  const campaign = (await catalogData.getCampaigns())
     .find((c) => c.slug.toLowerCase() === slug);
 
   if (!campaign) {
@@ -99,17 +94,16 @@ campaignsRouter.get('/:slug', (req: Request, res: Response) => {
     return;
   }
 
-  const products = catalogData
-    .getProducts()
+  const products = (await catalogData.getProducts())
     .filter((p) => campaign.featuredProductIds.includes(p.id));
 
   sendSuccess(res, { campaign, products });
 });
 
 // Banners
-bannersRouter.get('/', (req: Request, res: Response) => {
+bannersRouter.get('/', async (req: Request, res: Response) => {
   const placement = typeof req.query.placement === 'string' ? req.query.placement : undefined;
-  let banners = catalogData.getBanners().slice().sort((a, b) => a.order - b.order);
+  let banners = (await catalogData.getBanners()).slice().sort((a, b) => a.order - b.order);
   if (placement) {
     banners = banners.filter((b) => b.placement === placement);
   }

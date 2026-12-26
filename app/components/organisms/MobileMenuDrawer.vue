@@ -10,11 +10,43 @@ const catalogStore = useCatalogStore();
 const authStore = useAuthStore();
 
 const { mobileMenuOpen } = storeToRefs(uiStore);
-const { womanCategories, manCategories, unisexAndKidsCategories, brands } =
+const { womanCategories, manCategories, unisexAndKidsCategories } =
   storeToRefs(catalogStore);
 const { isAuthenticated } = storeToRefs(authStore);
 
-const activeTab = ref<'woman' | 'man' | 'other' | 'brands'>('woman');
+type MenuTab = 'woman' | 'man' | 'kids' | 'home' | 'srpls' | 'beauty';
+const activeTab = ref<MenuTab>('woman');
+
+const menuTabs: Array<{ id: MenuTab; label: string }> = [
+  { id: 'woman', label: 'KADIN' },
+  { id: 'man', label: 'ERKEK' },
+  { id: 'kids', label: 'ÇOCUK' },
+  { id: 'home', label: 'ZARÉ HOME' },
+  { id: 'srpls', label: 'STUDIO' },
+  { id: 'beauty', label: 'BEAUTY' },
+];
+
+const curatedLinks: Record<Exclude<MenuTab, 'woman' | 'man' | 'kids'>, Array<{ label: string; to: string }>> = {
+  home: [
+    { label: 'YENİ SEZON EV', to: '/campaigns' },
+    { label: 'SALON', to: '/category/bags-accessories' },
+    { label: 'YATAK ODASI', to: '/category/woman-knitwear' },
+    { label: 'SOFRA & MUTFAK', to: '/category/shoes' },
+    { label: 'BANYO', to: '/category/woman-coats' },
+  ],
+  srpls: [
+    { label: 'STUDIO SEÇKİSİ', to: '/campaigns' },
+    { label: 'DIŞ GİYİM', to: '/category/woman-coats' },
+    { label: 'İŞÇİLİK & DOKU', to: '/category/man-outerwear' },
+    { label: 'AKSESUARLAR', to: '/category/bags-accessories' },
+  ],
+  beauty: [
+    { label: 'GÜZELLİK SEÇKİSİ', to: '/campaigns' },
+    { label: 'PARFÜM', to: '/category/bags-accessories' },
+    { label: 'MAKYAJ', to: '/category/woman-dresses' },
+    { label: 'BAKIM', to: '/category/woman-knitwear' },
+  ],
+};
 </script>
 
 <template>
@@ -47,32 +79,13 @@ const activeTab = ref<'woman' | 'man' | 'other' | 'brands'>('woman');
 
         <div class="z-menu-drawer__tabs">
           <button
+            v-for="tab in menuTabs"
+            :key="tab.id"
             type="button"
-            :class="{ active: activeTab === 'woman' }"
-            @click="activeTab = 'woman'"
+            :class="{ active: activeTab === tab.id }"
+            @click="activeTab = tab.id"
           >
-            KADIN
-          </button>
-          <button
-            type="button"
-            :class="{ active: activeTab === 'man' }"
-            @click="activeTab = 'man'"
-          >
-            ERKEK
-          </button>
-          <button
-            type="button"
-            :class="{ active: activeTab === 'other' }"
-            @click="activeTab = 'other'"
-          >
-            AKSESUAR & ÇOCUK
-          </button>
-          <button
-            type="button"
-            :class="{ active: activeTab === 'brands' }"
-            @click="activeTab = 'brands'"
-          >
-            KOLEKSİYON
+            {{ tab.label }}
           </button>
         </div>
 
@@ -95,7 +108,7 @@ const activeTab = ref<'woman' | 'man' | 'other' | 'brands'>('woman');
             </li>
           </ul>
 
-          <ul v-else-if="activeTab === 'other'" class="z-menu-drawer__links">
+          <ul v-else-if="activeTab === 'kids'" class="z-menu-drawer__links">
             <li v-for="cat in unisexAndKidsCategories" :key="cat.slug">
               <NuxtLink :to="`/category/${cat.slug}`" @click="uiStore.closeMobileMenu()">
                 <span>{{ cat.name }}</span>
@@ -105,9 +118,9 @@ const activeTab = ref<'woman' | 'man' | 'other' | 'brands'>('woman');
           </ul>
 
           <ul v-else class="z-menu-drawer__links">
-            <li v-for="brand in brands" :key="brand.slug">
-              <NuxtLink :to="`/brands/${brand.slug}`" @click="uiStore.closeMobileMenu()">
-                <span>{{ brand.name }}</span>
+            <li v-for="link in curatedLinks[activeTab]" :key="link.label">
+              <NuxtLink :to="link.to" @click="uiStore.closeMobileMenu()">
+                <span>{{ link.label }}</span>
                 <AppIcon name="chevron-right" :size="14" />
               </NuxtLink>
             </li>

@@ -4,6 +4,11 @@ definePageMeta({
   middleware: ['auth'],
 });
 
+useSeoMeta({
+  title: 'Hesabım',
+  description: 'ZARÉ hesabınız, siparişleriniz, adresleriniz ve favorileriniz.',
+});
+
 const { logout } = useAuth();
 
 const navItems = [

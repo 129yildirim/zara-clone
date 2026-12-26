@@ -72,7 +72,7 @@ useSeoMeta({
   description: () => catData.value?.description ?? 'ZARÉ kategori koleksiyonu.',
   ogTitle: () => `${catData.value?.name ?? 'Kategori'} | ZARÉ`,
   ogDescription: () => catData.value?.description ?? 'ZARÉ kategori koleksiyonu.',
-  ogImage: () => catData.value?.image ?? '/images/banners/banner-1.svg',
+  ogImage: () => catData.value?.image ?? '/images/editorial/woman-coat-01.jpg',
 });
 </script>
 

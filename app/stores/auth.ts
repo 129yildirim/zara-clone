@@ -89,7 +89,7 @@ const SEED_ORDERS: Order[] = [
         slug: 'cift-yuzlu-yun-karisimli-kaban-001',
         referenceCode: 'REF. 2101/101',
         title: 'Çift Yüzlü Yün Karışımlı Kaban',
-        image: '/images/products/coat-ecru.svg',
+        image: '/images/editorial/woman-coat-01.jpg',
         price: 4490,
         colorName: 'Ekru',
         colorHex: '#e4dfd3',
@@ -221,6 +221,7 @@ export const useAuthStore = defineStore('auth', {
             } else {
               this.restoreDemoSession();
             }
+            await this.loadReviewsFromFirestore();
             this.initialized = true;
             unsubscribe();
             resolve();
@@ -229,6 +230,23 @@ export const useAuthStore = defineStore('auth', {
       } else {
         this.restoreDemoSession();
         this.initialized = true;
+      }
+    },
+
+    async loadReviewsFromFirestore(): Promise<void> {
+      const { $firebase } = useNuxtApp();
+      if (!$firebase?.isConfigured || !$firebase.db) return;
+
+      try {
+        const snapshot = await getDocs(collection($firebase.db, 'reviews'));
+        if (!snapshot.empty) {
+          this.reviews = snapshot.docs.map((reviewDoc) => ({
+            ...(reviewDoc.data() as Omit<Review, 'id'>),
+            id: reviewDoc.id,
+          }));
+        }
+      } catch {
+        // Keep the local sample reviews when Firestore is unavailable.
       }
     },
 

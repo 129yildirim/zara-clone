@@ -19,7 +19,7 @@ const { data, pending, error, refresh } = await useAsyncData(
 useSeoMeta({
   title: () => data.value?.campaign.title ?? 'Kampanya',
   description: () => data.value?.campaign.description ?? 'ZARÉ kampanya seçkisi.',
-  ogImage: () => data.value?.campaign.bannerImage ?? '/images/banners/banner-6.svg',
+  ogImage: () => data.value?.campaign.bannerImage ?? '/images/editorial/boots.jpg',
 });
 </script>
 

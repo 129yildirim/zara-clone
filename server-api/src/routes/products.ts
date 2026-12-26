@@ -11,7 +11,7 @@ function getParam(value: string | string[] | undefined): string {
 }
 
 // GET /api/products (filter, sort, pagination)
-productsRouter.get('/', (req: Request, res: Response) => {
+productsRouter.get('/', async (req: Request, res: Response) => {
   const query = req.query as Record<string, unknown>;
   if (
     query.minPrice !== undefined &&
@@ -23,20 +23,19 @@ productsRouter.get('/', (req: Request, res: Response) => {
   }
 
   const params = parseProductQuery(query);
-  const paginated = filterAndPaginateProducts(catalogData.getProducts(), params);
+  const paginated = filterAndPaginateProducts(await catalogData.getProducts(), params);
   res.status(200).json(paginated);
 });
 
 // GET /api/products/:id (by id or slug)
-productsRouter.get('/:id', (req: Request, res: Response) => {
+productsRouter.get('/:id', async (req: Request, res: Response) => {
   const key = getParam(req.params.id).trim();
   if (!key) {
     sendError(res, 400, 'Ürün kimliği geçersiz.');
     return;
   }
 
-  const product = catalogData
-    .getProducts()
+  const product = (await catalogData.getProducts())
     .find((p) => p.id === key || p.slug === key);
 
   if (!product) {
@@ -48,9 +47,9 @@ productsRouter.get('/:id', (req: Request, res: Response) => {
 });
 
 // GET /api/products/:id/related
-productsRouter.get('/:id/related', (req: Request, res: Response) => {
+productsRouter.get('/:id/related', async (req: Request, res: Response) => {
   const key = getParam(req.params.id).trim();
-  const products = catalogData.getProducts();
+  const products = await catalogData.getProducts();
   const target = products.find((p) => p.id === key || p.slug === key);
 
   if (!target) {

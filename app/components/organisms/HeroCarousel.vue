@@ -4,12 +4,18 @@ import type { Banner } from '~/types';
 
 interface Props {
   banners: Banner[];
+  landing?: boolean;
 }
 
-const props = defineProps<Props>();
+const props = withDefaults(defineProps<Props>(), { landing: false });
 
 const activeIndex = ref(0);
+const scrollOffset = ref(0);
 let timer: ReturnType<typeof setInterval> | null = null;
+
+function updateHeroScroll(): void {
+  if (props.landing) scrollOffset.value = Math.min(window.scrollY * 0.12, 90);
+}
 
 function next(): void {
   if (props.banners.length <= 1) return;
@@ -25,15 +31,25 @@ onMounted(() => {
   if (props.banners.length > 1) {
     timer = setInterval(next, 6000);
   }
+  if (props.landing) {
+    updateHeroScroll();
+    window.addEventListener('scroll', updateHeroScroll, { passive: true });
+  }
 });
 
 onUnmounted(() => {
   if (timer) clearInterval(timer);
+  if (props.landing) window.removeEventListener('scroll', updateHeroScroll);
 });
 </script>
 
 <template>
-  <section v-if="props.banners.length > 0" class="z-hero" aria-label="Öne çıkan koleksiyonlar">
+  <section
+    v-if="props.banners.length > 0"
+    class="z-hero"
+    :class="{ 'z-hero--landing': props.landing }"
+    aria-label="Öne çıkan koleksiyonlar"
+  >
     <div class="z-hero__slides">
       <div
         v-for="(banner, idx) in props.banners"
@@ -42,8 +58,19 @@ onUnmounted(() => {
         class="z-hero__slide"
         :class="`z-hero__slide--${banner.theme}`"
       >
-        <img :src="banner.image" :alt="banner.title" class="z-hero__img">
-        <div class="z-hero__overlay z-container">
+        <img
+          :src="banner.image"
+          :alt="props.landing ? 'Model siyah palto ve çanta ile editöryal poz veriyor' : banner.title"
+          class="z-hero__img"
+          :style="props.landing ? { transform: `translate3d(0, ${scrollOffset}px, 0) scale(1.06)` } : undefined"
+        >
+        <h1
+          v-if="props.landing"
+          class="z-hero__wordmark"
+          aria-label="ZARÉ"
+          :style="{ marginTop: `${scrollOffset * -0.2}px` }"
+        >ZARÉ</h1>
+        <div v-else class="z-hero__overlay z-container">
           <div class="z-hero__copy">
             <p class="z-hero__eyebrow">{{ banner.eyebrow }}</p>
             <h1 class="z-hero__title z-heading-display">{{ banner.title }}</h1>
@@ -59,7 +86,17 @@ onUnmounted(() => {
       </div>
     </div>
 
-    <div v-if="props.banners.length > 1" class="z-hero__controls z-container">
+    <a
+      v-if="props.landing"
+      href="#home-discovery"
+      class="z-hero__landing-arrow"
+      aria-label="Yeni gelenlere kaydır"
+    >
+      <span>AŞAĞI KAYDIRIN</span>
+      <AppIcon name="arrow-right" :size="22" />
+    </a>
+
+    <div v-else-if="props.banners.length > 1" class="z-hero__controls z-container">
       <div class="z-hero__dots">
         <button
           v-for="(banner, idx) in props.banners"
@@ -93,6 +130,62 @@ onUnmounted(() => {
   background-color: #111111;
 }
 
+.z-hero--landing {
+  height: 100svh;
+  min-height: 600px;
+  max-height: 1100px;
+  background: #c8c0b5;
+}
+
+.z-hero--landing .z-hero__img {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 76%;
+  object-position: center 28%;
+  will-change: transform;
+}
+
+.z-hero--landing::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 42%, rgba(200, 192, 181, 0.42) 63%, #c8c0b5 83%);
+}
+
+.z-hero__wordmark {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 67%;
+  transform: translateY(-50%) scaleX(.78);
+  transform-origin: left center;
+  color: #050505;
+  font-family: var(--font-serif);
+  font-size: clamp(5rem, 19vw, 18rem);
+  font-weight: 500;
+  letter-spacing: -0.11em;
+  line-height: 0.76;
+  white-space: nowrap;
+}
+
+.z-hero__landing-arrow {
+  position: absolute;
+  z-index: 3;
+  right: clamp(42px, 4.8vw, 68px);
+  bottom: 7.5%;
+  display: flex;
+  align-items: center;
+}
+
+.z-hero__landing-arrow span { display: none; }
+
+.z-hero__landing-arrow :deep(svg) {
+  transform: rotate(90deg);
+  width: 22px;
+  height: 22px;
+}
+
 .z-hero__slides,
 .z-hero__slide {
   width: 100%;
@@ -104,6 +197,34 @@ onUnmounted(() => {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+@media (max-width: 720px) {
+  .z-hero--landing {
+    min-height: 620px;
+    height: 100svh;
+  }
+
+  .z-hero--landing .z-hero__img {
+    width: 100%;
+    object-position: 43% center;
+  }
+
+  .z-hero--landing::after {
+    background: linear-gradient(90deg, rgba(200, 192, 181, 0.02) 20%, rgba(200, 192, 181, 0.4) 72%, #c8c0b5 100%);
+  }
+
+  .z-hero__wordmark {
+    top: 54%;
+    left: 40%;
+    font-size: clamp(5rem, 22vw, 10rem);
+    transform: translateY(-50%) scaleX(.78);
+  }
+
+  .z-hero__landing-arrow {
+    right: 22px;
+    bottom: 6%;
+  }
 }
 
 .z-hero__overlay {

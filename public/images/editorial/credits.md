@@ -1,0 +1,100 @@
+# Editorial photo credits
+
+All photos below are from Pexels and are used under the Pexels License (https://www.pexels.com/license/). They are independent stock photographs and are not Zara assets.
+
+- `woman-coat-01.jpg` — Laura Chouette, https://www.pexels.com/photo/female-model-posing-in-an-overcoat-20849570/
+- `woman-coat-02.jpg` — Oscar Steiner, https://www.pexels.com/photo/elegant-female-model-in-stylish-overcoat-36976462/
+- `woman-coat-03.jpg` — Nataliya Vaitkevich, https://www.pexels.com/photo/model-posing-in-coat-4456715/
+- `woman-dress.jpg` — Gursher Gill, https://www.pexels.com/photo/woman-in-elegant-dress-posing-on-street-25950186/
+- `woman-tailoring.jpg` — Anh Nguyen, https://www.pexels.com/photo/a-fashionable-woman-posing-in-a-city-26791383/
+- `man-coat-01.jpg` — Blaine Wood, https://www.pexels.com/photo/model-in-coat-19831623/
+- `man-coat-02.jpg` — David Kwewum, https://www.pexels.com/photo/man-in-beige-jacket-posing-in-studio-17842463/
+- `man-coat-03.jpg` — Dmitry Ovsyannikov, https://www.pexels.com/photo/model-in-coat-16735102/
+- `boots.jpg` — Lucas Pezeta, https://www.pexels.com/photo/close-up-photo-of-boots-2119220/
+- `handbag-01.jpg` — José Martin Segura Benites, https://www.pexels.com/photo/photo-of-a-leather-handbag-27100523/
+- `handbag-02.jpg` — Kateryna Naidenko, https://www.pexels.com/photo/close-up-of-black-leather-womens-bag-7364099/
+- `kids.jpg` — Antoni Shkraba, https://www.pexels.com/photo/group-of-fashionable-kids-6261877/
+
+## Additional product photography
+
+These additional Pexels photos are used under the [Pexels License](https://www.pexels.com/license/). Image files are named by their Pexels photo ID.
+
+- `pexels-1321875.jpg` — [Pexels photo 1321875](https://images.pexels.com/photos/1321875/pexels-photo-1321875.jpeg)
+- `pexels-1655843.jpg` — [Pexels photo 1655843](https://images.pexels.com/photos/1655843/pexels-photo-1655843.jpeg)
+- `pexels-1925532.jpg` — [Pexels photo 1925532](https://images.pexels.com/photos/1925532/pexels-photo-1925532.jpeg)
+- `pexels-3582500.jpg` — [Pexels photo 3582500](https://images.pexels.com/photos/3582500/pexels-photo-3582500.jpeg)
+- `pexels-4296071.jpg` — [Pexels photo 4296071](https://images.pexels.com/photos/4296071/pexels-photo-4296071.jpeg)
+- `pexels-4820233.jpg` — [Pexels photo 4820233](https://images.pexels.com/photos/4820233/pexels-photo-4820233.jpeg)
+- `pexels-5325565.jpg` — [Pexels photo 5325565](https://images.pexels.com/photos/5325565/pexels-photo-5325565.jpeg)
+- `pexels-5325586.jpg` — [Pexels photo 5325586](https://images.pexels.com/photos/5325586/pexels-photo-5325586.jpeg)
+- `pexels-5336942.jpg` — [Pexels photo 5336942](https://images.pexels.com/photos/5336942/pexels-photo-5336942.jpeg)
+- `pexels-5712104.jpg` — [Pexels photo 5712104](https://images.pexels.com/photos/5712104/pexels-photo-5712104.jpeg)
+- `pexels-5848788.jpg` — [Pexels photo 5848788](https://images.pexels.com/photos/5848788/pexels-photo-5848788.jpeg)
+- `pexels-5893853.jpg` — [Pexels photo 5893853](https://images.pexels.com/photos/5893853/pexels-photo-5893853.jpeg)
+- `pexels-6261878.jpg` — [Pexels photo 6261878](https://images.pexels.com/photos/6261878/pexels-photo-6261878.jpeg)
+- `pexels-6748636.jpg` — [Pexels photo 6748636](https://images.pexels.com/photos/6748636/pexels-photo-6748636.jpeg)
+- `pexels-7364099.jpg` — [Pexels photo 7364099](https://images.pexels.com/photos/7364099/pexels-photo-7364099.jpeg)
+- `pexels-7929690.jpg` — [Pexels photo 7929690](https://images.pexels.com/photos/7929690/pexels-photo-7929690.jpeg)
+- `pexels-7959652.jpg` — [Pexels photo 7959652](https://images.pexels.com/photos/7959652/pexels-photo-7959652.jpeg)
+- `pexels-8002651.jpg` — [Pexels photo 8002651](https://images.pexels.com/photos/8002651/pexels-photo-8002651.jpeg)
+- `pexels-8034500.jpg` — [Pexels photo 8034500](https://images.pexels.com/photos/8034500/pexels-photo-8034500.jpeg)
+- `pexels-8374661.jpg` — [Pexels photo 8374661](https://images.pexels.com/photos/8374661/pexels-photo-8374661.jpeg)
+- `pexels-8542594.jpg` — [Pexels photo 8542594](https://images.pexels.com/photos/8542594/pexels-photo-8542594.jpeg)
+- `pexels-9185784.jpg` — [Pexels photo 9185784](https://images.pexels.com/photos/9185784/pexels-photo-9185784.jpeg)
+- `pexels-9466127.jpg` — [Pexels photo 9466127](https://images.pexels.com/photos/9466127/pexels-photo-9466127.jpeg)
+- `pexels-10322264.jpg` — [Pexels photo 10322264](https://images.pexels.com/photos/10322264/pexels-photo-10322264.jpeg)
+- `pexels-10745027.jpg` — [Pexels photo 10745027](https://images.pexels.com/photos/10745027/pexels-photo-10745027.jpeg)
+- `pexels-11332383.jpg` — [Pexels photo 11332383](https://images.pexels.com/photos/11332383/pexels-photo-11332383.jpeg)
+- `pexels-11446748.jpg` — [Pexels photo 11446748](https://images.pexels.com/photos/11446748/pexels-photo-11446748.jpeg)
+- `pexels-12428373.jpg` — [Pexels photo 12428373](https://images.pexels.com/photos/12428373/pexels-photo-12428373.jpeg)
+- `pexels-12585669.jpg` — [Pexels photo 12585669](https://images.pexels.com/photos/12585669/pexels-photo-12585669.jpeg)
+- `pexels-12738118.jpg` — [Pexels photo 12738118](https://images.pexels.com/photos/12738118/pexels-photo-12738118.jpeg)
+- `pexels-12992579.jpg` — [Pexels photo 12992579](https://images.pexels.com/photos/12992579/pexels-photo-12992579.jpeg)
+- `pexels-13131795.jpg` — [Pexels photo 13131795](https://images.pexels.com/photos/13131795/pexels-photo-13131795.jpeg)
+- `pexels-13153053.jpg` — [Pexels photo 13153053](https://images.pexels.com/photos/13153053/pexels-photo-13153053.jpeg)
+- `pexels-13880230.jpg` — [Pexels photo 13880230](https://images.pexels.com/photos/13880230/pexels-photo-13880230.jpeg)
+- `pexels-14806252.jpg` — [Pexels photo 14806252](https://images.pexels.com/photos/14806252/pexels-photo-14806252.jpeg)
+- `pexels-14867422.jpg` — [Pexels photo 14867422](https://images.pexels.com/photos/14867422/pexels-photo-14867422.jpeg)
+- `pexels-15059374.jpg` — [Pexels photo 15059374](https://images.pexels.com/photos/15059374/pexels-photo-15059374.jpeg)
+- `pexels-15381773.jpg` — [Pexels photo 15381773](https://images.pexels.com/photos/15381773/pexels-photo-15381773.jpeg)
+- `pexels-15544302.jpg` — [Pexels photo 15544302](https://images.pexels.com/photos/15544302/pexels-photo-15544302.jpeg)
+- `pexels-15585439.jpg` — [Pexels photo 15585439](https://images.pexels.com/photos/15585439/pexels-photo-15585439.jpeg)
+- `pexels-15826885.jpg` — [Pexels photo 15826885](https://images.pexels.com/photos/15826885/pexels-photo-15826885.jpeg)
+- `pexels-16230601.jpg` — [Pexels photo 16230601](https://images.pexels.com/photos/16230601/pexels-photo-16230601.jpeg)
+- `pexels-16637500.jpg` — [Pexels photo 16637500](https://images.pexels.com/photos/16637500/pexels-photo-16637500.jpeg)
+- `pexels-17330129.jpg` — [Pexels photo 17330129](https://images.pexels.com/photos/17330129/pexels-photo-17330129.jpeg)
+- `pexels-17454555.jpg` — [Pexels photo 17454555](https://images.pexels.com/photos/17454555/pexels-photo-17454555.jpeg)
+- `pexels-17484793.jpg` — [Pexels photo 17484793](https://images.pexels.com/photos/17484793/pexels-photo-17484793.jpeg)
+- `pexels-17858294.jpg` — [Pexels photo 17858294](https://images.pexels.com/photos/17858294/pexels-photo-17858294.jpeg)
+- `pexels-18239409.jpg` — [Pexels photo 18239409](https://images.pexels.com/photos/18239409/pexels-photo-18239409.jpeg)
+- `pexels-18758209.jpg` — [Pexels photo 18758209](https://images.pexels.com/photos/18758209/pexels-photo-18758209.jpeg)
+- `pexels-19243446.jpg` — [Pexels photo 19243446](https://images.pexels.com/photos/19243446/pexels-photo-19243446.jpeg)
+- `pexels-19264213.jpg` — [Pexels photo 19264213](https://images.pexels.com/photos/19264213/pexels-photo-19264213.jpeg)
+- `pexels-19673473.jpg` — [Pexels photo 19673473](https://images.pexels.com/photos/19673473/pexels-photo-19673473.jpeg)
+- `pexels-19730650.jpg` — [Pexels photo 19730650](https://images.pexels.com/photos/19730650/pexels-photo-19730650.jpeg)
+- `pexels-19895835.jpg` — [Pexels photo 19895835](https://images.pexels.com/photos/19895835/pexels-photo-19895835.jpeg)
+- `pexels-20038945.jpg` — [Pexels photo 20038945](https://images.pexels.com/photos/20038945/pexels-photo-20038945.jpeg)
+- `pexels-20417830.jpg` — [Pexels photo 20417830](https://images.pexels.com/photos/20417830/pexels-photo-20417830.jpeg)
+- `pexels-20578707.jpg` — [Pexels photo 20578707](https://images.pexels.com/photos/20578707/pexels-photo-20578707.jpeg)
+- `pexels-22500809.jpg` — [Pexels photo 22500809](https://images.pexels.com/photos/22500809/pexels-photo-22500809.jpeg)
+- `pexels-24038868.jpg` — [Pexels photo 24038868](https://images.pexels.com/photos/24038868/pexels-photo-24038868.jpeg)
+- `pexels-25312250.jpg` — [Pexels photo 25312250](https://images.pexels.com/photos/25312250/pexels-photo-25312250.jpeg)
+- `pexels-27008320.jpg` — [Pexels photo 27008320](https://images.pexels.com/photos/27008320/pexels-photo-27008320.jpeg)
+- `pexels-27100786.jpg` — [Pexels photo 27100786](https://images.pexels.com/photos/27100786/pexels-photo-27100786.jpeg)
+- `pexels-27396757.jpg` — [Pexels photo 27396757](https://images.pexels.com/photos/27396757/pexels-photo-27396757.jpeg)
+- `pexels-29999843.jpg` — [Pexels photo 29999843](https://images.pexels.com/photos/29999843/pexels-photo-29999843.jpeg)
+- `pexels-30070071.jpg` — [Pexels photo 30070071](https://images.pexels.com/photos/30070071/pexels-photo-30070071.jpeg)
+- `pexels-30669409.jpg` — [Pexels photo 30669409](https://images.pexels.com/photos/30669409/pexels-photo-30669409.jpeg)
+- `pexels-31589335.jpg` — [Pexels photo 31589335](https://images.pexels.com/photos/31589335/pexels-photo-31589335.jpeg)
+- `pexels-33401555.jpg` — [Pexels photo 33401555](https://images.pexels.com/photos/33401555/pexels-photo-33401555.jpeg)
+- `pexels-33471459.jpg` — [Pexels photo 33471459](https://images.pexels.com/photos/33471459/pexels-photo-33471459.jpeg)
+- `pexels-33780926.jpg` — [Pexels photo 33780926](https://images.pexels.com/photos/33780926/pexels-photo-33780926.jpeg)
+- `pexels-35568698.jpg` — [Pexels photo 35568698](https://images.pexels.com/photos/35568698/pexels-photo-35568698.jpeg)
+- `pexels-35905248.jpg` — [Pexels photo 35905248](https://images.pexels.com/photos/35905248/pexels-photo-35905248.jpeg)
+- `pexels-36510865.jpg` — [Pexels photo 36510865](https://images.pexels.com/photos/36510865/pexels-photo-36510865.jpeg)
+- `pexels-36976467.jpg` — [Pexels photo 36976467](https://images.pexels.com/photos/36976467/pexels-photo-36976467.jpeg)
+- `pexels-37050983.jpg` — [Pexels photo 37050983](https://images.pexels.com/photos/37050983/pexels-photo-37050983.jpeg)
+- `pexels-38652309.jpg` — [Pexels photo 38652309](https://images.pexels.com/photos/38652309/pexels-photo-38652309.jpeg)
+- `pexels-40676108.jpg` — [Pexels photo 40676108](https://images.pexels.com/photos/40676108/pexels-photo-40676108.jpeg)
+- `pexels-2345236.jpg` — [Pexels photo 2345236](https://images.pexels.com/photos/2345236/pexels-photo-2345236.jpeg)
+- `pexels-31651941.jpg` — [Pexels photo 31651941](https://images.pexels.com/photos/31651941/pexels-photo-31651941.jpeg)

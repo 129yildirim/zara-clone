@@ -5,9 +5,14 @@
     "name": "Kadın Kaban & Trençkot",
     "gender": "woman",
     "description": "Yün karışımlı kruvaze kabanlar, su itici trençkotlar ve mimari kesimli dış giyim.",
-    "image": "/images/categories/woman-coats.svg",
+    "image": "/images/editorial/woman-coat-01.jpg",
     "productCount": 12,
-    "subcategories": ["Yün Kaban", "Trençkot", "Şişme Mont", "Pelerin"]
+    "subcategories": [
+      "Yün Kaban",
+      "Trençkot",
+      "Şişme Mont",
+      "Pelerin"
+    ]
   },
   {
     "id": "cat-2",
@@ -15,9 +20,14 @@
     "name": "Kadın Elbise & Tulum",
     "gender": "woman",
     "description": "Saten slip elbiseler, drapeli midi tasarımlar ve akşam davet kapsülü.",
-    "image": "/images/categories/woman-dresses.svg",
+    "image": "/images/editorial/woman-dress.jpg",
     "productCount": 10,
-    "subcategories": ["Midi Elbise", "Saten Elbise", "Triko Elbise", "Tulum"]
+    "subcategories": [
+      "Midi Elbise",
+      "Saten Elbise",
+      "Triko Elbise",
+      "Tulum"
+    ]
   },
   {
     "id": "cat-3",
@@ -25,9 +35,13 @@
     "name": "Kadın Blazer & Takım",
     "gender": "woman",
     "description": "Keskin omuzlu oversize blazerlar, yelekler ve terzi işi takım parçaları.",
-    "image": "/images/categories/woman-blazers.svg",
+    "image": "/images/editorial/woman-tailoring.jpg",
     "productCount": 9,
-    "subcategories": ["Oversize Blazer", "Kruvaze Ceket", "Yelek"]
+    "subcategories": [
+      "Oversize Blazer",
+      "Kruvaze Ceket",
+      "Yelek"
+    ]
   },
   {
     "id": "cat-4",
@@ -35,9 +49,13 @@
     "name": "Kadın Triko & Kazak",
     "gender": "woman",
     "description": "Kaşmir dokulu balıkçı yaka kazaklar, ince ribana hırkalar ve mevsimlik trikolar.",
-    "image": "/images/categories/woman-knitwear.svg",
+    "image": "/images/editorial/pexels-8034500.jpg",
     "productCount": 9,
-    "subcategories": ["Kaşmir Karışım", "Hırka", "Balıkçı Yaka"]
+    "subcategories": [
+      "Kaşmir Karışım",
+      "Hırka",
+      "Balıkçı Yaka"
+    ]
   },
   {
     "id": "cat-5",
@@ -45,9 +63,13 @@
     "name": "Kadın Pantolon & Jean",
     "gender": "woman",
     "description": "Yüksek bel pileli pantolonlar, wide-leg denim ve akışkan kesimler.",
-    "image": "/images/categories/woman-trousers.svg",
+    "image": "/images/editorial/pexels-16230601.jpg",
     "productCount": 9,
-    "subcategories": ["Pileli Pantolon", "Wide Leg", "Straight Jean"]
+    "subcategories": [
+      "Pileli Pantolon",
+      "Wide Leg",
+      "Straight Jean"
+    ]
   },
   {
     "id": "cat-6",
@@ -55,9 +77,13 @@
     "name": "Erkek Dış Giyim",
     "gender": "man",
     "description": "Teknik dokulu parkalar, yün pardösüler ve deri detaylı ceketler.",
-    "image": "/images/categories/man-outerwear.svg",
+    "image": "/images/editorial/man-coat-01.jpg",
     "productCount": 9,
-    "subcategories": ["Yün Pardösü", "Bomber", "Teknik Parka"]
+    "subcategories": [
+      "Yün Pardösü",
+      "Bomber",
+      "Teknik Parka"
+    ]
   },
   {
     "id": "cat-7",
@@ -65,9 +91,13 @@
     "name": "Erkek Gömlek & Overshirt",
     "gender": "man",
     "description": "Poplin, keten ve ağır gramajlı pamuk overshirt modelleri.",
-    "image": "/images/categories/man-shirts.svg",
+    "image": "/images/editorial/pexels-19895835.jpg",
     "productCount": 9,
-    "subcategories": ["Poplin Gömlek", "Overshirt", "Keten Gömlek"]
+    "subcategories": [
+      "Poplin Gömlek",
+      "Overshirt",
+      "Keten Gömlek"
+    ]
   },
   {
     "id": "cat-8",
@@ -75,9 +105,13 @@
     "name": "Erkek Pantolon & Denim",
     "gender": "man",
     "description": "Relaxed fit chino pantolonlar, selvedge denim ve takım altları.",
-    "image": "/images/categories/man-trousers.svg",
+    "image": "/images/editorial/pexels-17858294.jpg",
     "productCount": 9,
-    "subcategories": ["Chino", "Relaxed Denim", "Kumaş Pantolon"]
+    "subcategories": [
+      "Chino",
+      "Relaxed Denim",
+      "Kumaş Pantolon"
+    ]
   },
   {
     "id": "cat-9",
@@ -85,9 +119,13 @@
     "name": "Erkek Triko & Sweatshirt",
     "gender": "man",
     "description": "Merinos yünü kazaklar, fermuarlı triko polo ve ağır pamuklu sweatshirtler.",
-    "image": "/images/categories/man-knitwear.svg",
+    "image": "/images/editorial/pexels-6748636.jpg",
     "productCount": 8,
-    "subcategories": ["Merinos Kazak", "Fermuarlı Triko", "Hoodie"]
+    "subcategories": [
+      "Merinos Kazak",
+      "Fermuarlı Triko",
+      "Hoodie"
+    ]
   },
   {
     "id": "cat-10",
@@ -95,9 +133,14 @@
     "name": "Ayakkabı & Bot",
     "gender": "unisex",
     "description": "Hakiki deri Chelsea botlar, sivri burun topuklular ve minimalist loaferlar.",
-    "image": "/images/categories/shoes.svg",
+    "image": "/images/editorial/boots.jpg",
     "productCount": 8,
-    "subcategories": ["Deri Bot", "Loafer", "Sneaker", "Topuklu"]
+    "subcategories": [
+      "Deri Bot",
+      "Loafer",
+      "Sneaker",
+      "Topuklu"
+    ]
   },
   {
     "id": "cat-11",
@@ -105,9 +148,14 @@
     "name": "Çanta & Aksesuar",
     "gender": "unisex",
     "description": "Geometrik deri omuz çantaları, kemerler, kaşmir atkılar ve güneş gözlükleri.",
-    "image": "/images/categories/bags-accessories.svg",
+    "image": "/images/editorial/handbag-01.jpg",
     "productCount": 8,
-    "subcategories": ["Omuz Çantası", "Tote Çanta", "Kemer", "Atkı"]
+    "subcategories": [
+      "Omuz Çantası",
+      "Tote Çanta",
+      "Kemer",
+      "Atkı"
+    ]
   },
   {
     "id": "cat-12",
@@ -115,8 +163,12 @@
     "name": "Çocuk Editöryal",
     "gender": "kids",
     "description": "Organik pamuklu kapsül koleksiyon, rahat kesim ceketler ve günlük temel parçalar.",
-    "image": "/images/categories/kids-editorial.svg",
+    "image": "/images/editorial/kids.jpg",
     "productCount": 8,
-    "subcategories": ["Dış Giyim", "Triko", "Takım"]
+    "subcategories": [
+      "Dış Giyim",
+      "Triko",
+      "Takım"
+    ]
   }
 ]

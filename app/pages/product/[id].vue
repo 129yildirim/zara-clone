@@ -66,7 +66,7 @@ useSeoMeta({
   description: () => product.value?.description ?? 'ZARÉ ürün detayı.',
   ogTitle: () => `${product.value?.title ?? 'Ürün'} | ZARÉ`,
   ogDescription: () => product.value?.description ?? 'ZARÉ ürün detayı.',
-  ogImage: () => product.value?.images[0] ?? '/images/banners/banner-1.svg',
+  ogImage: () => product.value?.images[0] ?? '/images/editorial/woman-coat-01.jpg',
 });
 </script>
 

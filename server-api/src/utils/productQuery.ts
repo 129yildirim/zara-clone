@@ -1,4 +1,4 @@
-import type { Product, ProductFilterParams, PaginatedResponse } from '../../app/types';
+import type { Product, ProductFilterParams, PaginatedResponse } from '../../../app/types';
 
 function readStringParam(value: unknown): string | undefined {
   if (typeof value === 'string' && value.trim().length > 0) {

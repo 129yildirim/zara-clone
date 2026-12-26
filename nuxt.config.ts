@@ -61,6 +61,7 @@ export default defineNuxtConfig({
     '/faq': { prerender: true },
     '/contact': { prerender: true },
     '/privacy': { prerender: true },
+    '/privacy-policy': { prerender: true },
     '/returns': { prerender: true },
     '/terms': { prerender: true },
 

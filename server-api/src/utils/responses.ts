@@ -1,5 +1,5 @@
 import type { Response } from 'express';
-import type { ApiResponse } from '../../app/types/api';
+import type { ApiResponse } from '../../../app/types/api';
 
 export function sendSuccess<T>(res: Response, data: T, message?: string, status = 200): void {
   const payload: ApiResponse<T> = {

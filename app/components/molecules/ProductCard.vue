@@ -21,7 +21,7 @@ const selectedColorName = ref(props.product.colors[0]?.name ?? '');
 
 const activeImage = computed(() => {
   const matched = props.product.colors.find((c) => c.name === selectedColorName.value);
-  return matched?.image ?? props.product.images[0] ?? '/images/products/coat-black.svg';
+  return matched?.image ?? props.product.images[0] ?? '/images/editorial/woman-coat-01.jpg';
 });
 
 const defaultSize = computed<ProductSize>(() => props.product.sizes[0] ?? 'M');

@@ -5,6 +5,12 @@ import { useCartStore } from '~/stores/cart';
 import { useFavoritesStore } from '~/stores/favorites';
 import { useUiStore } from '~/stores/ui';
 
+interface Props {
+  landing?: boolean;
+}
+
+const props = withDefaults(defineProps<Props>(), { landing: false });
+
 const uiStore = useUiStore();
 const cartStore = useCartStore();
 const favoritesStore = useFavoritesStore();
@@ -25,8 +31,40 @@ const primaryLinks = [
 </script>
 
 <template>
-  <header class="z-header">
+  <header class="z-header" :class="{ 'z-header--landing': props.landing }">
     <div class="z-header__inner z-container">
+      <template v-if="props.landing">
+        <button
+          type="button"
+          class="z-header__icon-btn z-header__landing-menu"
+          aria-label="Menüyü aç"
+          @click="uiStore.openMobileMenu()"
+        >
+          <span class="z-header__menu-lines" aria-hidden="true"><i /><i /></span>
+        </button>
+
+        <button
+          type="button"
+          class="z-header__search-trigger z-header__landing-search"
+          aria-label="Arama aç"
+          @click="uiStore.openSearchOverlay()"
+        >
+          <span>ARA</span>
+        </button>
+
+        <aside class="z-header__landing-rail" aria-label="Hızlı bağlantılar">
+          <button type="button" @click="uiStore.openMiniCart()">
+            SEPET <span>|</span> {{ itemCount }}
+          </button>
+          <button v-if="!isAuthenticated" type="button" @click="uiStore.openAuthModal('login')">
+            GİRİŞ YAP
+          </button>
+          <NuxtLink v-else to="/account">HESABIM</NuxtLink>
+          <NuxtLink to="/faq">YARDIM</NuxtLink>
+        </aside>
+      </template>
+
+      <template v-else>
       <div class="z-header__left">
         <button
           type="button"
@@ -95,6 +133,7 @@ const primaryLinks = [
           </ClientOnly>
         </button>
       </div>
+      </template>
     </div>
   </header>
 </template>
@@ -110,12 +149,117 @@ const primaryLinks = [
   border-bottom: 1px solid var(--color-border);
 }
 
+.z-header--landing {
+  position: absolute;
+  inset: 0 0 auto;
+  height: auto;
+  background: transparent;
+  border: 0;
+  backdrop-filter: none;
+  color: #111111;
+}
+
+.z-header--landing .z-header__inner {
+  max-width: none;
+  min-height: 92px;
+  padding: 24px clamp(20px, 2vw, 28px);
+  align-items: flex-start;
+}
+
+.z-header__landing-menu {
+  padding: 0;
+  width: 64px;
+  height: 32px;
+  justify-content: flex-start;
+}
+
+.z-header__menu-lines {
+  width: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.z-header__menu-lines i {
+  display: block;
+  width: 64px;
+  height: 1px;
+  background: currentColor;
+}
+
+.z-header__landing-search {
+  position: absolute;
+  top: 24px;
+  right: clamp(22px, 3.1vw, 44px);
+  width: 136px;
+  justify-content: flex-end;
+  padding: 8px 0 9px;
+  border-bottom-color: currentColor;
+  font-size: 12px;
+  letter-spacing: .12em;
+}
+
+.z-header__landing-rail {
+  position: absolute;
+  top: clamp(150px, 27vh, 230px);
+  right: clamp(18px, 3vw, 52px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 14px;
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+}
+
+.z-header__landing-rail button,
+.z-header__landing-rail a {
+  border-bottom: 1px solid transparent;
+  padding-bottom: 3px;
+}
+
+.z-header__landing-rail button:hover,
+.z-header__landing-rail a:hover {
+  border-bottom-color: currentColor;
+}
+
+.z-header__landing-rail span {
+  margin-inline: 4px;
+}
+
 .z-header__inner {
   height: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .z-header--landing .z-header__inner {
+    min-height: 76px;
+    padding: 18px 20px;
+  }
+
+  .z-header__landing-search {
+    top: 17px;
+    right: 20px;
+    width: 78px;
+  }
+
+  .z-header__landing-menu,
+  .z-header__menu-lines,
+  .z-header__menu-lines i {
+    width: 46px;
+  }
+
+  .z-header__menu-lines { gap: 9px; }
+
+  .z-header__landing-rail {
+    top: 96px;
+    right: 20px;
+    gap: 10px;
+    font-size: 9px;
+  }
 }
 
 .z-header__left {

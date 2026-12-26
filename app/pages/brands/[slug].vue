@@ -33,7 +33,7 @@ watch(filters, () => void refresh(), { deep: true });
 useSeoMeta({
   title: () => brand.value?.name ?? 'Koleksiyon',
   description: () => brand.value?.description ?? 'ZARÉ kapsül koleksiyonu.',
-  ogImage: () => brand.value?.coverImage ?? '/images/banners/banner-1.svg',
+  ogImage: () => brand.value?.coverImage ?? '/images/editorial/woman-coat-01.jpg',
 });
 </script>
 

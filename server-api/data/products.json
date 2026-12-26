@@ -20,25 +20,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "woman",
     "images": [
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg"
+      "/images/editorial/woman-coat-01.jpg",
+      "/images/editorial/woman-coat-02.jpg",
+      "/images/editorial/woman-coat-03.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/woman-coat-01.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/woman-coat-02.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/woman-coat-03.jpg"
       }
     ],
     "sizes": [
@@ -189,25 +189,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "woman",
     "images": [
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg"
+      "/images/editorial/woman-coat-02.jpg",
+      "/images/editorial/woman-coat-03.jpg",
+      "/images/editorial/pexels-36976467.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/woman-coat-02.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/woman-coat-03.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       }
     ],
     "sizes": [
@@ -358,25 +358,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "woman",
     "images": [
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg"
+      "/images/editorial/woman-coat-03.jpg",
+      "/images/editorial/pexels-36976467.jpg",
+      "/images/editorial/pexels-30669409.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/woman-coat-03.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-30669409.jpg"
       }
     ],
     "sizes": [
@@ -529,25 +529,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "woman",
     "images": [
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg"
+      "/images/editorial/pexels-36976467.jpg",
+      "/images/editorial/pexels-30669409.jpg",
+      "/images/editorial/pexels-20578707.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-30669409.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-20578707.jpg"
       }
     ],
     "sizes": [
@@ -698,25 +698,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "woman",
     "images": [
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg"
+      "/images/editorial/pexels-30669409.jpg",
+      "/images/editorial/pexels-20578707.jpg",
+      "/images/editorial/pexels-36976467.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-30669409.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-20578707.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       }
     ],
     "sizes": [
@@ -867,25 +867,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "woman",
     "images": [
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg"
+      "/images/editorial/pexels-20578707.jpg",
+      "/images/editorial/pexels-36976467.jpg",
+      "/images/editorial/woman-coat-01.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-20578707.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/woman-coat-01.jpg"
       }
     ],
     "sizes": [
@@ -1036,25 +1036,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "woman",
     "images": [
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg"
+      "/images/editorial/pexels-36976467.jpg",
+      "/images/editorial/woman-coat-01.jpg",
+      "/images/editorial/woman-coat-02.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/woman-coat-01.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/woman-coat-02.jpg"
       }
     ],
     "sizes": [
@@ -1207,25 +1207,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "woman",
     "images": [
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg"
+      "/images/editorial/woman-coat-01.jpg",
+      "/images/editorial/woman-coat-02.jpg",
+      "/images/editorial/woman-coat-03.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/woman-coat-01.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/woman-coat-02.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/woman-coat-03.jpg"
       }
     ],
     "sizes": [
@@ -1376,25 +1376,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "woman",
     "images": [
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg"
+      "/images/editorial/woman-coat-02.jpg",
+      "/images/editorial/woman-coat-03.jpg",
+      "/images/editorial/pexels-36976467.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/woman-coat-02.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/woman-coat-03.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       }
     ],
     "sizes": [
@@ -1545,25 +1545,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "woman",
     "images": [
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg"
+      "/images/editorial/woman-coat-03.jpg",
+      "/images/editorial/pexels-36976467.jpg",
+      "/images/editorial/pexels-30669409.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/woman-coat-03.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-30669409.jpg"
       }
     ],
     "sizes": [
@@ -1714,25 +1714,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "woman",
     "images": [
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg"
+      "/images/editorial/pexels-36976467.jpg",
+      "/images/editorial/pexels-30669409.jpg",
+      "/images/editorial/pexels-20578707.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-30669409.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-20578707.jpg"
       }
     ],
     "sizes": [
@@ -1885,25 +1885,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "woman",
     "images": [
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg"
+      "/images/editorial/pexels-30669409.jpg",
+      "/images/editorial/pexels-20578707.jpg",
+      "/images/editorial/pexels-36976467.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-30669409.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-20578707.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-36976467.jpg"
       }
     ],
     "sizes": [
@@ -2054,25 +2054,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "woman",
     "images": [
-      "/images/products/dress-slate.svg",
-      "/images/products/dress-camel.svg",
-      "/images/products/dress-black.svg"
+      "/images/editorial/woman-dress.jpg",
+      "/images/editorial/pexels-31651941.jpg",
+      "/images/editorial/pexels-2345236.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/dress-slate.svg"
+        "image": "/images/editorial/woman-dress.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/dress-camel.svg"
+        "image": "/images/editorial/pexels-31651941.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/dress-black.svg"
+        "image": "/images/editorial/pexels-2345236.jpg"
       }
     ],
     "sizes": [
@@ -2201,25 +2201,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "woman",
     "images": [
-      "/images/products/dress-black.svg",
-      "/images/products/dress-ecru.svg",
-      "/images/products/dress-espresso.svg"
+      "/images/editorial/pexels-31651941.jpg",
+      "/images/editorial/pexels-2345236.jpg",
+      "/images/editorial/pexels-1655843.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/dress-black.svg"
+        "image": "/images/editorial/pexels-31651941.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/dress-ecru.svg"
+        "image": "/images/editorial/pexels-2345236.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/dress-espresso.svg"
+        "image": "/images/editorial/pexels-1655843.jpg"
       }
     ],
     "sizes": [
@@ -2348,25 +2348,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "woman",
     "images": [
-      "/images/products/dress-espresso.svg",
-      "/images/products/dress-slate.svg",
-      "/images/products/dress-camel.svg"
+      "/images/editorial/pexels-2345236.jpg",
+      "/images/editorial/pexels-1655843.jpg",
+      "/images/editorial/pexels-17454555.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/dress-espresso.svg"
+        "image": "/images/editorial/pexels-2345236.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/dress-slate.svg"
+        "image": "/images/editorial/pexels-1655843.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/dress-camel.svg"
+        "image": "/images/editorial/pexels-17454555.jpg"
       }
     ],
     "sizes": [
@@ -2497,25 +2497,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "woman",
     "images": [
-      "/images/products/dress-camel.svg",
-      "/images/products/dress-black.svg",
-      "/images/products/dress-ecru.svg"
+      "/images/editorial/pexels-1655843.jpg",
+      "/images/editorial/pexels-17454555.jpg",
+      "/images/editorial/pexels-24038868.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/dress-camel.svg"
+        "image": "/images/editorial/pexels-1655843.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/dress-black.svg"
+        "image": "/images/editorial/pexels-17454555.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/dress-ecru.svg"
+        "image": "/images/editorial/pexels-24038868.jpg"
       }
     ],
     "sizes": [
@@ -2644,25 +2644,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "woman",
     "images": [
-      "/images/products/dress-ecru.svg",
-      "/images/products/dress-espresso.svg",
-      "/images/products/dress-slate.svg"
+      "/images/editorial/pexels-17454555.jpg",
+      "/images/editorial/pexels-24038868.jpg",
+      "/images/editorial/pexels-8002651.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/dress-ecru.svg"
+        "image": "/images/editorial/pexels-17454555.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/dress-espresso.svg"
+        "image": "/images/editorial/pexels-24038868.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/dress-slate.svg"
+        "image": "/images/editorial/pexels-8002651.jpg"
       }
     ],
     "sizes": [
@@ -2791,25 +2791,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "woman",
     "images": [
-      "/images/products/dress-slate.svg",
-      "/images/products/dress-camel.svg",
-      "/images/products/dress-black.svg"
+      "/images/editorial/pexels-24038868.jpg",
+      "/images/editorial/pexels-8002651.jpg",
+      "/images/editorial/pexels-10322264.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/dress-slate.svg"
+        "image": "/images/editorial/pexels-24038868.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/dress-camel.svg"
+        "image": "/images/editorial/pexels-8002651.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/dress-black.svg"
+        "image": "/images/editorial/pexels-10322264.jpg"
       }
     ],
     "sizes": [
@@ -2938,25 +2938,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "woman",
     "images": [
-      "/images/products/dress-black.svg",
-      "/images/products/dress-ecru.svg",
-      "/images/products/dress-espresso.svg"
+      "/images/editorial/pexels-8002651.jpg",
+      "/images/editorial/pexels-10322264.jpg",
+      "/images/editorial/pexels-13153053.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/dress-black.svg"
+        "image": "/images/editorial/pexels-8002651.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/dress-ecru.svg"
+        "image": "/images/editorial/pexels-10322264.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/dress-espresso.svg"
+        "image": "/images/editorial/pexels-13153053.jpg"
       }
     ],
     "sizes": [
@@ -3087,25 +3087,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "woman",
     "images": [
-      "/images/products/dress-espresso.svg",
-      "/images/products/dress-slate.svg",
-      "/images/products/dress-camel.svg"
+      "/images/editorial/pexels-10322264.jpg",
+      "/images/editorial/pexels-13153053.jpg",
+      "/images/editorial/woman-dress.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/dress-espresso.svg"
+        "image": "/images/editorial/pexels-10322264.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/dress-slate.svg"
+        "image": "/images/editorial/pexels-13153053.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/dress-camel.svg"
+        "image": "/images/editorial/woman-dress.jpg"
       }
     ],
     "sizes": [
@@ -3234,25 +3234,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "woman",
     "images": [
-      "/images/products/dress-camel.svg",
-      "/images/products/dress-black.svg",
-      "/images/products/dress-ecru.svg"
+      "/images/editorial/pexels-13153053.jpg",
+      "/images/editorial/woman-dress.jpg",
+      "/images/editorial/pexels-31651941.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/dress-camel.svg"
+        "image": "/images/editorial/pexels-13153053.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/dress-black.svg"
+        "image": "/images/editorial/woman-dress.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/dress-ecru.svg"
+        "image": "/images/editorial/pexels-31651941.jpg"
       }
     ],
     "sizes": [
@@ -3381,25 +3381,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "woman",
     "images": [
-      "/images/products/dress-ecru.svg",
-      "/images/products/dress-espresso.svg",
-      "/images/products/dress-slate.svg"
+      "/images/editorial/woman-dress.jpg",
+      "/images/editorial/pexels-31651941.jpg",
+      "/images/editorial/pexels-2345236.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/dress-ecru.svg"
+        "image": "/images/editorial/woman-dress.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/dress-espresso.svg"
+        "image": "/images/editorial/pexels-31651941.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/dress-slate.svg"
+        "image": "/images/editorial/pexels-2345236.jpg"
       }
     ],
     "sizes": [
@@ -3528,25 +3528,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-slate.svg",
-      "/images/products/blazer-camel.svg",
-      "/images/products/blazer-black.svg"
+      "/images/editorial/woman-tailoring.jpg",
+      "/images/editorial/pexels-33401555.jpg",
+      "/images/editorial/pexels-4820233.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/blazer-slate.svg"
+        "image": "/images/editorial/woman-tailoring.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/blazer-camel.svg"
+        "image": "/images/editorial/pexels-33401555.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/blazer-black.svg"
+        "image": "/images/editorial/pexels-4820233.jpg"
       }
     ],
     "sizes": [
@@ -3699,25 +3699,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-black.svg",
-      "/images/products/blazer-ecru.svg",
-      "/images/products/blazer-espresso.svg"
+      "/images/editorial/pexels-33401555.jpg",
+      "/images/editorial/pexels-4820233.jpg",
+      "/images/editorial/pexels-7959652.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/blazer-black.svg"
+        "image": "/images/editorial/pexels-33401555.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/blazer-ecru.svg"
+        "image": "/images/editorial/pexels-4820233.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/blazer-espresso.svg"
+        "image": "/images/editorial/pexels-7959652.jpg"
       }
     ],
     "sizes": [
@@ -3868,25 +3868,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-espresso.svg",
-      "/images/products/blazer-slate.svg",
-      "/images/products/blazer-camel.svg"
+      "/images/editorial/pexels-4820233.jpg",
+      "/images/editorial/pexels-7959652.jpg",
+      "/images/editorial/pexels-19673473.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/blazer-espresso.svg"
+        "image": "/images/editorial/pexels-4820233.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/blazer-slate.svg"
+        "image": "/images/editorial/pexels-7959652.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/blazer-camel.svg"
+        "image": "/images/editorial/pexels-19673473.jpg"
       }
     ],
     "sizes": [
@@ -4037,25 +4037,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-camel.svg",
-      "/images/products/blazer-black.svg",
-      "/images/products/blazer-ecru.svg"
+      "/images/editorial/pexels-7959652.jpg",
+      "/images/editorial/pexels-19673473.jpg",
+      "/images/editorial/pexels-8374661.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/blazer-camel.svg"
+        "image": "/images/editorial/pexels-7959652.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/blazer-black.svg"
+        "image": "/images/editorial/pexels-19673473.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/blazer-ecru.svg"
+        "image": "/images/editorial/pexels-8374661.jpg"
       }
     ],
     "sizes": [
@@ -4206,25 +4206,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-ecru.svg",
-      "/images/products/blazer-espresso.svg",
-      "/images/products/blazer-slate.svg"
+      "/images/editorial/pexels-19673473.jpg",
+      "/images/editorial/pexels-8374661.jpg",
+      "/images/editorial/woman-tailoring.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/blazer-ecru.svg"
+        "image": "/images/editorial/pexels-19673473.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/blazer-espresso.svg"
+        "image": "/images/editorial/pexels-8374661.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/blazer-slate.svg"
+        "image": "/images/editorial/woman-tailoring.jpg"
       }
     ],
     "sizes": [
@@ -4377,25 +4377,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-slate.svg",
-      "/images/products/blazer-camel.svg",
-      "/images/products/blazer-black.svg"
+      "/images/editorial/pexels-8374661.jpg",
+      "/images/editorial/woman-tailoring.jpg",
+      "/images/editorial/pexels-33401555.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/blazer-slate.svg"
+        "image": "/images/editorial/pexels-8374661.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/blazer-camel.svg"
+        "image": "/images/editorial/woman-tailoring.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/blazer-black.svg"
+        "image": "/images/editorial/pexels-33401555.jpg"
       }
     ],
     "sizes": [
@@ -4546,25 +4546,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-black.svg",
-      "/images/products/blazer-ecru.svg",
-      "/images/products/blazer-espresso.svg"
+      "/images/editorial/woman-tailoring.jpg",
+      "/images/editorial/pexels-33401555.jpg",
+      "/images/editorial/pexels-4820233.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/blazer-black.svg"
+        "image": "/images/editorial/woman-tailoring.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/blazer-ecru.svg"
+        "image": "/images/editorial/pexels-33401555.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/blazer-espresso.svg"
+        "image": "/images/editorial/pexels-4820233.jpg"
       }
     ],
     "sizes": [
@@ -4715,25 +4715,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-espresso.svg",
-      "/images/products/blazer-slate.svg",
-      "/images/products/blazer-camel.svg"
+      "/images/editorial/pexels-33401555.jpg",
+      "/images/editorial/pexels-4820233.jpg",
+      "/images/editorial/pexels-7959652.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/blazer-espresso.svg"
+        "image": "/images/editorial/pexels-33401555.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/blazer-slate.svg"
+        "image": "/images/editorial/pexels-4820233.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/blazer-camel.svg"
+        "image": "/images/editorial/pexels-7959652.jpg"
       }
     ],
     "sizes": [
@@ -4884,25 +4884,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "woman",
     "images": [
-      "/images/products/blazer-camel.svg",
-      "/images/products/blazer-black.svg",
-      "/images/products/blazer-ecru.svg"
+      "/images/editorial/pexels-4820233.jpg",
+      "/images/editorial/pexels-7959652.jpg",
+      "/images/editorial/pexels-19673473.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/blazer-camel.svg"
+        "image": "/images/editorial/pexels-4820233.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/blazer-black.svg"
+        "image": "/images/editorial/pexels-7959652.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/blazer-ecru.svg"
+        "image": "/images/editorial/pexels-19673473.jpg"
       }
     ],
     "sizes": [
@@ -5055,25 +5055,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "woman",
     "images": [
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg",
-      "/images/products/knit-camel.svg"
+      "/images/editorial/pexels-8034500.jpg",
+      "/images/editorial/pexels-13880230.jpg",
+      "/images/editorial/pexels-19264213.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-8034500.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-13880230.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-19264213.jpg"
       }
     ],
     "sizes": [
@@ -5202,25 +5202,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "woman",
     "images": [
-      "/images/products/knit-camel.svg",
-      "/images/products/knit-black.svg",
-      "/images/products/knit-ecru.svg"
+      "/images/editorial/pexels-13880230.jpg",
+      "/images/editorial/pexels-19264213.jpg",
+      "/images/editorial/pexels-11446748.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-13880230.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-19264213.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-11446748.jpg"
       }
     ],
     "sizes": [
@@ -5349,25 +5349,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "woman",
     "images": [
-      "/images/products/knit-ecru.svg",
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg"
+      "/images/editorial/pexels-19264213.jpg",
+      "/images/editorial/pexels-11446748.jpg",
+      "/images/editorial/pexels-5712104.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-19264213.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-11446748.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-5712104.jpg"
       }
     ],
     "sizes": [
@@ -5496,25 +5496,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "woman",
     "images": [
-      "/images/products/knit-slate.svg",
-      "/images/products/knit-camel.svg",
-      "/images/products/knit-black.svg"
+      "/images/editorial/pexels-11446748.jpg",
+      "/images/editorial/pexels-5712104.jpg",
+      "/images/editorial/pexels-7929690.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-11446748.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-5712104.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-7929690.jpg"
       }
     ],
     "sizes": [
@@ -5645,25 +5645,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "woman",
     "images": [
-      "/images/products/knit-black.svg",
-      "/images/products/knit-ecru.svg",
-      "/images/products/knit-espresso.svg"
+      "/images/editorial/pexels-5712104.jpg",
+      "/images/editorial/pexels-7929690.jpg",
+      "/images/editorial/pexels-13131795.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-5712104.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-7929690.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-13131795.jpg"
       }
     ],
     "sizes": [
@@ -5792,25 +5792,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "woman",
     "images": [
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg",
-      "/images/products/knit-camel.svg"
+      "/images/editorial/pexels-7929690.jpg",
+      "/images/editorial/pexels-13131795.jpg",
+      "/images/editorial/pexels-35905248.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-7929690.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-13131795.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-35905248.jpg"
       }
     ],
     "sizes": [
@@ -5939,25 +5939,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "woman",
     "images": [
-      "/images/products/knit-camel.svg",
-      "/images/products/knit-black.svg",
-      "/images/products/knit-ecru.svg"
+      "/images/editorial/pexels-13131795.jpg",
+      "/images/editorial/pexels-35905248.jpg",
+      "/images/editorial/pexels-10745027.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-13131795.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-35905248.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-10745027.jpg"
       }
     ],
     "sizes": [
@@ -6086,25 +6086,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "woman",
     "images": [
-      "/images/products/knit-ecru.svg",
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg"
+      "/images/editorial/pexels-35905248.jpg",
+      "/images/editorial/pexels-10745027.jpg",
+      "/images/editorial/pexels-9185784.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-35905248.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-10745027.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-9185784.jpg"
       }
     ],
     "sizes": [
@@ -6235,25 +6235,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "woman",
     "images": [
-      "/images/products/knit-slate.svg",
-      "/images/products/knit-camel.svg",
-      "/images/products/knit-black.svg"
+      "/images/editorial/pexels-10745027.jpg",
+      "/images/editorial/pexels-9185784.jpg",
+      "/images/editorial/pexels-3582500.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-10745027.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-9185784.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-3582500.jpg"
       }
     ],
     "sizes": [
@@ -6382,25 +6382,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-ecru.svg",
-      "/images/products/trouser-espresso.svg",
-      "/images/products/trouser-slate.svg"
+      "/images/editorial/pexels-16230601.jpg",
+      "/images/editorial/pexels-27100786.jpg",
+      "/images/editorial/pexels-40676108.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-16230601.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-27100786.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-40676108.jpg"
       }
     ],
     "sizes": [
@@ -6551,25 +6551,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg",
-      "/images/products/trouser-black.svg"
+      "/images/editorial/pexels-27100786.jpg",
+      "/images/editorial/pexels-40676108.jpg",
+      "/images/editorial/pexels-15585439.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-27100786.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-40676108.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-15585439.jpg"
       }
     ],
     "sizes": [
@@ -6720,25 +6720,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-black.svg",
-      "/images/products/trouser-ecru.svg",
-      "/images/products/trouser-espresso.svg"
+      "/images/editorial/pexels-40676108.jpg",
+      "/images/editorial/pexels-15585439.jpg",
+      "/images/editorial/pexels-19243446.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-40676108.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-15585439.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-19243446.jpg"
       }
     ],
     "sizes": [
@@ -6891,25 +6891,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-espresso.svg",
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg"
+      "/images/editorial/pexels-15585439.jpg",
+      "/images/editorial/pexels-19243446.jpg",
+      "/images/editorial/pexels-18239409.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-15585439.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-19243446.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-18239409.jpg"
       }
     ],
     "sizes": [
@@ -7060,25 +7060,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-camel.svg",
-      "/images/products/trouser-black.svg",
-      "/images/products/trouser-ecru.svg"
+      "/images/editorial/pexels-19243446.jpg",
+      "/images/editorial/pexels-18239409.jpg",
+      "/images/editorial/woman-tailoring.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-19243446.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-18239409.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/woman-tailoring.jpg"
       }
     ],
     "sizes": [
@@ -7229,25 +7229,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-ecru.svg",
-      "/images/products/trouser-espresso.svg",
-      "/images/products/trouser-slate.svg"
+      "/images/editorial/pexels-18239409.jpg",
+      "/images/editorial/woman-tailoring.jpg",
+      "/images/editorial/pexels-16230601.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-18239409.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/woman-tailoring.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-16230601.jpg"
       }
     ],
     "sizes": [
@@ -7398,25 +7398,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg",
-      "/images/products/trouser-black.svg"
+      "/images/editorial/woman-tailoring.jpg",
+      "/images/editorial/pexels-16230601.jpg",
+      "/images/editorial/pexels-27100786.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/woman-tailoring.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-16230601.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-27100786.jpg"
       }
     ],
     "sizes": [
@@ -7569,25 +7569,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-black.svg",
-      "/images/products/trouser-ecru.svg",
-      "/images/products/trouser-espresso.svg"
+      "/images/editorial/pexels-16230601.jpg",
+      "/images/editorial/pexels-27100786.jpg",
+      "/images/editorial/pexels-40676108.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-16230601.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-27100786.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-40676108.jpg"
       }
     ],
     "sizes": [
@@ -7738,25 +7738,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "woman",
     "images": [
-      "/images/products/trouser-espresso.svg",
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg"
+      "/images/editorial/pexels-27100786.jpg",
+      "/images/editorial/pexels-40676108.jpg",
+      "/images/editorial/pexels-15585439.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-27100786.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-40676108.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-15585439.jpg"
       }
     ],
     "sizes": [
@@ -7907,25 +7907,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "man",
     "images": [
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg"
+      "/images/editorial/man-coat-01.jpg",
+      "/images/editorial/man-coat-02.jpg",
+      "/images/editorial/man-coat-03.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/man-coat-01.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/man-coat-02.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/man-coat-03.jpg"
       }
     ],
     "sizes": [
@@ -8076,25 +8076,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "man",
     "images": [
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg"
+      "/images/editorial/man-coat-02.jpg",
+      "/images/editorial/man-coat-03.jpg",
+      "/images/editorial/pexels-15381773.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/man-coat-02.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/man-coat-03.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       }
     ],
     "sizes": [
@@ -8247,25 +8247,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "man",
     "images": [
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg"
+      "/images/editorial/man-coat-03.jpg",
+      "/images/editorial/pexels-15381773.jpg",
+      "/images/editorial/pexels-36510865.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/man-coat-03.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       }
     ],
     "sizes": [
@@ -8416,25 +8416,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "man",
     "images": [
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg"
+      "/images/editorial/pexels-15381773.jpg",
+      "/images/editorial/pexels-36510865.jpg",
+      "/images/editorial/pexels-27396757.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       }
     ],
     "sizes": [
@@ -8585,25 +8585,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "man",
     "images": [
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg"
+      "/images/editorial/pexels-36510865.jpg",
+      "/images/editorial/pexels-27396757.jpg",
+      "/images/editorial/pexels-37050983.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-37050983.jpg"
       }
     ],
     "sizes": [
@@ -8754,25 +8754,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "man",
     "images": [
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg"
+      "/images/editorial/pexels-27396757.jpg",
+      "/images/editorial/pexels-37050983.jpg",
+      "/images/editorial/pexels-12738118.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-37050983.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-12738118.jpg"
       }
     ],
     "sizes": [
@@ -8925,25 +8925,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "man",
     "images": [
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg",
-      "/images/products/coat-camel.svg"
+      "/images/editorial/pexels-37050983.jpg",
+      "/images/editorial/pexels-12738118.jpg",
+      "/images/editorial/pexels-33780926.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-37050983.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-12738118.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-33780926.jpg"
       }
     ],
     "sizes": [
@@ -9094,25 +9094,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "man",
     "images": [
-      "/images/products/coat-camel.svg",
-      "/images/products/coat-black.svg",
-      "/images/products/coat-ecru.svg"
+      "/images/editorial/pexels-12738118.jpg",
+      "/images/editorial/pexels-33780926.jpg",
+      "/images/editorial/pexels-20417830.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/coat-camel.svg"
+        "image": "/images/editorial/pexels-12738118.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/coat-black.svg"
+        "image": "/images/editorial/pexels-33780926.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-20417830.jpg"
       }
     ],
     "sizes": [
@@ -9263,25 +9263,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "man",
     "images": [
-      "/images/products/coat-ecru.svg",
-      "/images/products/coat-espresso.svg",
-      "/images/products/coat-slate.svg"
+      "/images/editorial/pexels-33780926.jpg",
+      "/images/editorial/pexels-20417830.jpg",
+      "/images/editorial/pexels-38652309.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/coat-ecru.svg"
+        "image": "/images/editorial/pexels-33780926.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/coat-espresso.svg"
+        "image": "/images/editorial/pexels-20417830.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/coat-slate.svg"
+        "image": "/images/editorial/pexels-38652309.jpg"
       }
     ],
     "sizes": [
@@ -9432,25 +9432,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "man",
     "images": [
-      "/images/products/shirt-camel.svg",
-      "/images/products/shirt-black.svg",
-      "/images/products/shirt-ecru.svg"
+      "/images/editorial/pexels-19895835.jpg",
+      "/images/editorial/pexels-15544302.jpg",
+      "/images/editorial/pexels-17858294.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shirt-camel.svg"
+        "image": "/images/editorial/pexels-19895835.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shirt-black.svg"
+        "image": "/images/editorial/pexels-15544302.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shirt-ecru.svg"
+        "image": "/images/editorial/pexels-17858294.jpg"
       }
     ],
     "sizes": [
@@ -9603,25 +9603,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "man",
     "images": [
-      "/images/products/shirt-ecru.svg",
-      "/images/products/shirt-espresso.svg",
-      "/images/products/shirt-slate.svg"
+      "/images/editorial/pexels-15544302.jpg",
+      "/images/editorial/pexels-17858294.jpg",
+      "/images/editorial/pexels-25312250.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shirt-ecru.svg"
+        "image": "/images/editorial/pexels-15544302.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shirt-espresso.svg"
+        "image": "/images/editorial/pexels-17858294.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shirt-slate.svg"
+        "image": "/images/editorial/pexels-25312250.jpg"
       }
     ],
     "sizes": [
@@ -9772,25 +9772,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "man",
     "images": [
-      "/images/products/shirt-slate.svg",
-      "/images/products/shirt-camel.svg",
-      "/images/products/shirt-black.svg"
+      "/images/editorial/pexels-17858294.jpg",
+      "/images/editorial/pexels-25312250.jpg",
+      "/images/editorial/pexels-20038945.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shirt-slate.svg"
+        "image": "/images/editorial/pexels-17858294.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shirt-camel.svg"
+        "image": "/images/editorial/pexels-25312250.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shirt-black.svg"
+        "image": "/images/editorial/pexels-20038945.jpg"
       }
     ],
     "sizes": [
@@ -9941,25 +9941,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "man",
     "images": [
-      "/images/products/shirt-black.svg",
-      "/images/products/shirt-ecru.svg",
-      "/images/products/shirt-espresso.svg"
+      "/images/editorial/pexels-25312250.jpg",
+      "/images/editorial/pexels-20038945.jpg",
+      "/images/editorial/pexels-15381773.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shirt-black.svg"
+        "image": "/images/editorial/pexels-25312250.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shirt-ecru.svg"
+        "image": "/images/editorial/pexels-20038945.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shirt-espresso.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       }
     ],
     "sizes": [
@@ -10110,25 +10110,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "man",
     "images": [
-      "/images/products/shirt-espresso.svg",
-      "/images/products/shirt-slate.svg",
-      "/images/products/shirt-camel.svg"
+      "/images/editorial/pexels-20038945.jpg",
+      "/images/editorial/pexels-15381773.jpg",
+      "/images/editorial/pexels-36510865.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shirt-espresso.svg"
+        "image": "/images/editorial/pexels-20038945.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shirt-slate.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shirt-camel.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       }
     ],
     "sizes": [
@@ -10281,25 +10281,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "man",
     "images": [
-      "/images/products/shirt-camel.svg",
-      "/images/products/shirt-black.svg",
-      "/images/products/shirt-ecru.svg"
+      "/images/editorial/pexels-15381773.jpg",
+      "/images/editorial/pexels-36510865.jpg",
+      "/images/editorial/pexels-27396757.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shirt-camel.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shirt-black.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shirt-ecru.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       }
     ],
     "sizes": [
@@ -10450,25 +10450,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "man",
     "images": [
-      "/images/products/shirt-ecru.svg",
-      "/images/products/shirt-espresso.svg",
-      "/images/products/shirt-slate.svg"
+      "/images/editorial/pexels-36510865.jpg",
+      "/images/editorial/pexels-27396757.jpg",
+      "/images/editorial/pexels-16637500.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shirt-ecru.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shirt-espresso.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shirt-slate.svg"
+        "image": "/images/editorial/pexels-16637500.jpg"
       }
     ],
     "sizes": [
@@ -10619,25 +10619,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "man",
     "images": [
-      "/images/products/shirt-slate.svg",
-      "/images/products/shirt-camel.svg",
-      "/images/products/shirt-black.svg"
+      "/images/editorial/pexels-27396757.jpg",
+      "/images/editorial/pexels-16637500.jpg",
+      "/images/editorial/pexels-19895835.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shirt-slate.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shirt-camel.svg"
+        "image": "/images/editorial/pexels-16637500.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shirt-black.svg"
+        "image": "/images/editorial/pexels-19895835.jpg"
       }
     ],
     "sizes": [
@@ -10788,25 +10788,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "man",
     "images": [
-      "/images/products/shirt-black.svg",
-      "/images/products/shirt-ecru.svg",
-      "/images/products/shirt-espresso.svg"
+      "/images/editorial/pexels-16637500.jpg",
+      "/images/editorial/pexels-19895835.jpg",
+      "/images/editorial/pexels-15544302.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shirt-black.svg"
+        "image": "/images/editorial/pexels-16637500.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shirt-ecru.svg"
+        "image": "/images/editorial/pexels-19895835.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shirt-espresso.svg"
+        "image": "/images/editorial/pexels-15544302.jpg"
       }
     ],
     "sizes": [
@@ -10959,25 +10959,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "man",
     "images": [
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg",
-      "/images/products/trouser-black.svg"
+      "/images/editorial/pexels-17858294.jpg",
+      "/images/editorial/pexels-15381773.jpg",
+      "/images/editorial/pexels-27396757.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-17858294.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       }
     ],
     "sizes": [
@@ -11128,25 +11128,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "man",
     "images": [
-      "/images/products/trouser-black.svg",
-      "/images/products/trouser-ecru.svg",
-      "/images/products/trouser-espresso.svg"
+      "/images/editorial/pexels-15381773.jpg",
+      "/images/editorial/pexels-27396757.jpg",
+      "/images/editorial/pexels-37050983.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-15381773.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-37050983.jpg"
       }
     ],
     "sizes": [
@@ -11297,25 +11297,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "man",
     "images": [
-      "/images/products/trouser-espresso.svg",
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg"
+      "/images/editorial/pexels-27396757.jpg",
+      "/images/editorial/pexels-37050983.jpg",
+      "/images/editorial/pexels-12738118.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-27396757.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-37050983.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-12738118.jpg"
       }
     ],
     "sizes": [
@@ -11466,25 +11466,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "man",
     "images": [
-      "/images/products/trouser-camel.svg",
-      "/images/products/trouser-black.svg",
-      "/images/products/trouser-ecru.svg"
+      "/images/editorial/pexels-37050983.jpg",
+      "/images/editorial/pexels-12738118.jpg",
+      "/images/editorial/pexels-33780926.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-37050983.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-12738118.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-33780926.jpg"
       }
     ],
     "sizes": [
@@ -11637,25 +11637,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "man",
     "images": [
-      "/images/products/trouser-ecru.svg",
-      "/images/products/trouser-espresso.svg",
-      "/images/products/trouser-slate.svg"
+      "/images/editorial/pexels-12738118.jpg",
+      "/images/editorial/pexels-33780926.jpg",
+      "/images/editorial/pexels-20417830.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-12738118.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-33780926.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-20417830.jpg"
       }
     ],
     "sizes": [
@@ -11806,25 +11806,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "man",
     "images": [
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg",
-      "/images/products/trouser-black.svg"
+      "/images/editorial/pexels-33780926.jpg",
+      "/images/editorial/pexels-20417830.jpg",
+      "/images/editorial/pexels-38652309.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-33780926.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-20417830.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-38652309.jpg"
       }
     ],
     "sizes": [
@@ -11975,25 +11975,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "man",
     "images": [
-      "/images/products/trouser-black.svg",
-      "/images/products/trouser-ecru.svg",
-      "/images/products/trouser-espresso.svg"
+      "/images/editorial/pexels-20417830.jpg",
+      "/images/editorial/pexels-38652309.jpg",
+      "/images/editorial/pexels-15826885.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-20417830.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-38652309.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-15826885.jpg"
       }
     ],
     "sizes": [
@@ -12144,25 +12144,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "man",
     "images": [
-      "/images/products/trouser-espresso.svg",
-      "/images/products/trouser-slate.svg",
-      "/images/products/trouser-camel.svg"
+      "/images/editorial/pexels-38652309.jpg",
+      "/images/editorial/pexels-15826885.jpg",
+      "/images/editorial/pexels-16637500.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/trouser-espresso.svg"
+        "image": "/images/editorial/pexels-38652309.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/trouser-slate.svg"
+        "image": "/images/editorial/pexels-15826885.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-16637500.jpg"
       }
     ],
     "sizes": [
@@ -12315,25 +12315,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "man",
     "images": [
-      "/images/products/trouser-camel.svg",
-      "/images/products/trouser-black.svg",
-      "/images/products/trouser-ecru.svg"
+      "/images/editorial/pexels-15826885.jpg",
+      "/images/editorial/pexels-16637500.jpg",
+      "/images/editorial/pexels-17484793.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/trouser-camel.svg"
+        "image": "/images/editorial/pexels-15826885.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/trouser-black.svg"
+        "image": "/images/editorial/pexels-16637500.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/trouser-ecru.svg"
+        "image": "/images/editorial/pexels-17484793.jpg"
       }
     ],
     "sizes": [
@@ -12484,25 +12484,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "man",
     "images": [
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg",
-      "/images/products/knit-camel.svg"
+      "/images/editorial/pexels-6748636.jpg",
+      "/images/editorial/pexels-35568698.jpg",
+      "/images/editorial/pexels-19730650.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-6748636.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-35568698.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-19730650.jpg"
       }
     ],
     "sizes": [
@@ -12653,25 +12653,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "man",
     "images": [
-      "/images/products/knit-camel.svg",
-      "/images/products/knit-black.svg",
-      "/images/products/knit-ecru.svg"
+      "/images/editorial/pexels-35568698.jpg",
+      "/images/editorial/pexels-19730650.jpg",
+      "/images/editorial/pexels-18758209.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-35568698.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-19730650.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-18758209.jpg"
       }
     ],
     "sizes": [
@@ -12822,25 +12822,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "man",
     "images": [
-      "/images/products/knit-ecru.svg",
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg"
+      "/images/editorial/pexels-19730650.jpg",
+      "/images/editorial/pexels-18758209.jpg",
+      "/images/editorial/pexels-31589335.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-19730650.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-18758209.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-31589335.jpg"
       }
     ],
     "sizes": [
@@ -12993,25 +12993,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "man",
     "images": [
-      "/images/products/knit-slate.svg",
-      "/images/products/knit-camel.svg",
-      "/images/products/knit-black.svg"
+      "/images/editorial/pexels-18758209.jpg",
+      "/images/editorial/pexels-31589335.jpg",
+      "/images/editorial/pexels-20038945.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-18758209.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-31589335.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-20038945.jpg"
       }
     ],
     "sizes": [
@@ -13162,25 +13162,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "man",
     "images": [
-      "/images/products/knit-black.svg",
-      "/images/products/knit-ecru.svg",
-      "/images/products/knit-espresso.svg"
+      "/images/editorial/pexels-31589335.jpg",
+      "/images/editorial/pexels-20038945.jpg",
+      "/images/editorial/pexels-36510865.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-31589335.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-20038945.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       }
     ],
     "sizes": [
@@ -13331,25 +13331,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "man",
     "images": [
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg",
-      "/images/products/knit-camel.svg"
+      "/images/editorial/pexels-20038945.jpg",
+      "/images/editorial/pexels-36510865.jpg",
+      "/images/editorial/pexels-15826885.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-20038945.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-15826885.jpg"
       }
     ],
     "sizes": [
@@ -13500,25 +13500,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "man",
     "images": [
-      "/images/products/knit-camel.svg",
-      "/images/products/knit-black.svg",
-      "/images/products/knit-ecru.svg"
+      "/images/editorial/pexels-36510865.jpg",
+      "/images/editorial/pexels-15826885.jpg",
+      "/images/editorial/pexels-6748636.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/knit-camel.svg"
+        "image": "/images/editorial/pexels-36510865.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/knit-black.svg"
+        "image": "/images/editorial/pexels-15826885.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-6748636.jpg"
       }
     ],
     "sizes": [
@@ -13671,25 +13671,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "man",
     "images": [
-      "/images/products/knit-ecru.svg",
-      "/images/products/knit-espresso.svg",
-      "/images/products/knit-slate.svg"
+      "/images/editorial/pexels-15826885.jpg",
+      "/images/editorial/pexels-6748636.jpg",
+      "/images/editorial/pexels-35568698.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/knit-ecru.svg"
+        "image": "/images/editorial/pexels-15826885.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/knit-espresso.svg"
+        "image": "/images/editorial/pexels-6748636.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/knit-slate.svg"
+        "image": "/images/editorial/pexels-35568698.jpg"
       }
     ],
     "sizes": [
@@ -13840,25 +13840,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-black.svg",
-      "/images/products/shoe-ecru.svg",
-      "/images/products/shoe-espresso.svg"
+      "/images/editorial/boots.jpg",
+      "/images/editorial/pexels-1925532.jpg",
+      "/images/editorial/pexels-27008320.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shoe-black.svg"
+        "image": "/images/editorial/boots.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shoe-ecru.svg"
+        "image": "/images/editorial/pexels-1925532.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shoe-espresso.svg"
+        "image": "/images/editorial/pexels-27008320.jpg"
       }
     ],
     "sizes": [
@@ -14097,25 +14097,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-espresso.svg",
-      "/images/products/shoe-slate.svg",
-      "/images/products/shoe-camel.svg"
+      "/images/editorial/pexels-1925532.jpg",
+      "/images/editorial/pexels-27008320.jpg",
+      "/images/editorial/pexels-22500809.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shoe-espresso.svg"
+        "image": "/images/editorial/pexels-1925532.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shoe-slate.svg"
+        "image": "/images/editorial/pexels-27008320.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shoe-camel.svg"
+        "image": "/images/editorial/pexels-22500809.jpg"
       }
     ],
     "sizes": [
@@ -14354,25 +14354,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-camel.svg",
-      "/images/products/shoe-black.svg",
-      "/images/products/shoe-ecru.svg"
+      "/images/editorial/pexels-27008320.jpg",
+      "/images/editorial/pexels-22500809.jpg",
+      "/images/editorial/pexels-4296071.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shoe-camel.svg"
+        "image": "/images/editorial/pexels-27008320.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shoe-black.svg"
+        "image": "/images/editorial/pexels-22500809.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shoe-ecru.svg"
+        "image": "/images/editorial/pexels-4296071.jpg"
       }
     ],
     "sizes": [
@@ -14613,25 +14613,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-ecru.svg",
-      "/images/products/shoe-espresso.svg",
-      "/images/products/shoe-slate.svg"
+      "/images/editorial/pexels-22500809.jpg",
+      "/images/editorial/pexels-4296071.jpg",
+      "/images/editorial/pexels-1321875.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shoe-ecru.svg"
+        "image": "/images/editorial/pexels-22500809.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shoe-espresso.svg"
+        "image": "/images/editorial/pexels-4296071.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shoe-slate.svg"
+        "image": "/images/editorial/pexels-1321875.jpg"
       }
     ],
     "sizes": [
@@ -14870,25 +14870,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-slate.svg",
-      "/images/products/shoe-camel.svg",
-      "/images/products/shoe-black.svg"
+      "/images/editorial/pexels-4296071.jpg",
+      "/images/editorial/pexels-1321875.jpg",
+      "/images/editorial/pexels-11332383.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shoe-slate.svg"
+        "image": "/images/editorial/pexels-4296071.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shoe-camel.svg"
+        "image": "/images/editorial/pexels-1321875.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shoe-black.svg"
+        "image": "/images/editorial/pexels-11332383.jpg"
       }
     ],
     "sizes": [
@@ -15127,25 +15127,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-black.svg",
-      "/images/products/shoe-ecru.svg",
-      "/images/products/shoe-espresso.svg"
+      "/images/editorial/pexels-1321875.jpg",
+      "/images/editorial/pexels-11332383.jpg",
+      "/images/editorial/pexels-29999843.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shoe-black.svg"
+        "image": "/images/editorial/pexels-1321875.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shoe-ecru.svg"
+        "image": "/images/editorial/pexels-11332383.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shoe-espresso.svg"
+        "image": "/images/editorial/pexels-29999843.jpg"
       }
     ],
     "sizes": [
@@ -15384,25 +15384,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-espresso.svg",
-      "/images/products/shoe-slate.svg",
-      "/images/products/shoe-camel.svg"
+      "/images/editorial/pexels-11332383.jpg",
+      "/images/editorial/pexels-29999843.jpg",
+      "/images/editorial/pexels-12585669.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/shoe-espresso.svg"
+        "image": "/images/editorial/pexels-11332383.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/shoe-slate.svg"
+        "image": "/images/editorial/pexels-29999843.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shoe-camel.svg"
+        "image": "/images/editorial/pexels-12585669.jpg"
       }
     ],
     "sizes": [
@@ -15643,25 +15643,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "unisex",
     "images": [
-      "/images/products/shoe-camel.svg",
-      "/images/products/shoe-black.svg",
-      "/images/products/shoe-ecru.svg"
+      "/images/editorial/pexels-29999843.jpg",
+      "/images/editorial/pexels-12585669.jpg",
+      "/images/editorial/pexels-5336942.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/shoe-camel.svg"
+        "image": "/images/editorial/pexels-29999843.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/shoe-black.svg"
+        "image": "/images/editorial/pexels-12585669.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/shoe-ecru.svg"
+        "image": "/images/editorial/pexels-5336942.jpg"
       }
     ],
     "sizes": [
@@ -15900,25 +15900,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-slate.svg",
-      "/images/products/bag-camel.svg",
-      "/images/products/bag-black.svg"
+      "/images/editorial/handbag-01.jpg",
+      "/images/editorial/handbag-02.jpg",
+      "/images/editorial/pexels-14867422.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/bag-slate.svg"
+        "image": "/images/editorial/handbag-01.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/bag-camel.svg"
+        "image": "/images/editorial/handbag-02.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/bag-black.svg"
+        "image": "/images/editorial/pexels-14867422.jpg"
       }
     ],
     "sizes": [
@@ -15981,25 +15981,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-black.svg",
-      "/images/products/bag-ecru.svg",
-      "/images/products/bag-espresso.svg"
+      "/images/editorial/handbag-02.jpg",
+      "/images/editorial/pexels-14867422.jpg",
+      "/images/editorial/pexels-14806252.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/bag-black.svg"
+        "image": "/images/editorial/handbag-02.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/bag-ecru.svg"
+        "image": "/images/editorial/pexels-14867422.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/bag-espresso.svg"
+        "image": "/images/editorial/pexels-14806252.jpg"
       }
     ],
     "sizes": [
@@ -16062,25 +16062,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-espresso.svg",
-      "/images/products/bag-slate.svg",
-      "/images/products/bag-camel.svg"
+      "/images/editorial/pexels-14867422.jpg",
+      "/images/editorial/pexels-14806252.jpg",
+      "/images/editorial/pexels-12428373.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/bag-espresso.svg"
+        "image": "/images/editorial/pexels-14867422.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/bag-slate.svg"
+        "image": "/images/editorial/pexels-14806252.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/bag-camel.svg"
+        "image": "/images/editorial/pexels-12428373.jpg"
       }
     ],
     "sizes": [
@@ -16145,25 +16145,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-camel.svg",
-      "/images/products/bag-black.svg",
-      "/images/products/bag-ecru.svg"
+      "/images/editorial/pexels-14806252.jpg",
+      "/images/editorial/pexels-12428373.jpg",
+      "/images/editorial/pexels-7364099.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/bag-camel.svg"
+        "image": "/images/editorial/pexels-14806252.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/bag-black.svg"
+        "image": "/images/editorial/pexels-12428373.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/bag-ecru.svg"
+        "image": "/images/editorial/pexels-7364099.jpg"
       }
     ],
     "sizes": [
@@ -16226,25 +16226,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-ecru.svg",
-      "/images/products/bag-espresso.svg",
-      "/images/products/bag-slate.svg"
+      "/images/editorial/pexels-12428373.jpg",
+      "/images/editorial/pexels-7364099.jpg",
+      "/images/editorial/pexels-17330129.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/bag-ecru.svg"
+        "image": "/images/editorial/pexels-12428373.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/bag-espresso.svg"
+        "image": "/images/editorial/pexels-7364099.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/bag-slate.svg"
+        "image": "/images/editorial/pexels-17330129.jpg"
       }
     ],
     "sizes": [
@@ -16307,25 +16307,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-slate.svg",
-      "/images/products/bag-camel.svg",
-      "/images/products/bag-black.svg"
+      "/images/editorial/pexels-7364099.jpg",
+      "/images/editorial/pexels-17330129.jpg",
+      "/images/editorial/pexels-9466127.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/bag-slate.svg"
+        "image": "/images/editorial/pexels-7364099.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/bag-camel.svg"
+        "image": "/images/editorial/pexels-17330129.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/bag-black.svg"
+        "image": "/images/editorial/pexels-9466127.jpg"
       }
     ],
     "sizes": [
@@ -16388,25 +16388,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-black.svg",
-      "/images/products/bag-ecru.svg",
-      "/images/products/bag-espresso.svg"
+      "/images/editorial/pexels-17330129.jpg",
+      "/images/editorial/pexels-9466127.jpg",
+      "/images/editorial/pexels-15059374.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/bag-black.svg"
+        "image": "/images/editorial/pexels-17330129.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/bag-ecru.svg"
+        "image": "/images/editorial/pexels-9466127.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/bag-espresso.svg"
+        "image": "/images/editorial/pexels-15059374.jpg"
       }
     ],
     "sizes": [
@@ -16471,25 +16471,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "unisex",
     "images": [
-      "/images/products/bag-espresso.svg",
-      "/images/products/bag-slate.svg",
-      "/images/products/bag-camel.svg"
+      "/images/editorial/pexels-9466127.jpg",
+      "/images/editorial/pexels-15059374.jpg",
+      "/images/editorial/pexels-12992579.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/bag-espresso.svg"
+        "image": "/images/editorial/pexels-9466127.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/bag-slate.svg"
+        "image": "/images/editorial/pexels-15059374.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/bag-camel.svg"
+        "image": "/images/editorial/pexels-12992579.jpg"
       }
     ],
     "sizes": [
@@ -16552,25 +16552,25 @@
     "brandName": "MONOLITH TAILORING",
     "gender": "kids",
     "images": [
-      "/images/products/kids-ecru.svg",
-      "/images/products/kids-espresso.svg",
-      "/images/products/kids-slate.svg"
+      "/images/editorial/kids.jpg",
+      "/images/editorial/pexels-6261878.jpg",
+      "/images/editorial/pexels-5893853.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/kids-ecru.svg"
+        "image": "/images/editorial/kids.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/kids-espresso.svg"
+        "image": "/images/editorial/pexels-6261878.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/kids-slate.svg"
+        "image": "/images/editorial/pexels-5893853.jpg"
       }
     ],
     "sizes": [
@@ -16699,25 +16699,25 @@
     "brandName": "URBAN MINIMAL",
     "gender": "kids",
     "images": [
-      "/images/products/kids-slate.svg",
-      "/images/products/kids-camel.svg",
-      "/images/products/kids-black.svg"
+      "/images/editorial/pexels-6261878.jpg",
+      "/images/editorial/pexels-5893853.jpg",
+      "/images/editorial/pexels-30070071.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/kids-slate.svg"
+        "image": "/images/editorial/pexels-6261878.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/kids-camel.svg"
+        "image": "/images/editorial/pexels-5893853.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/kids-black.svg"
+        "image": "/images/editorial/pexels-30070071.jpg"
       }
     ],
     "sizes": [
@@ -16846,25 +16846,25 @@
     "brandName": "LEATHER CRAFT",
     "gender": "kids",
     "images": [
-      "/images/products/kids-black.svg",
-      "/images/products/kids-ecru.svg",
-      "/images/products/kids-espresso.svg"
+      "/images/editorial/pexels-5893853.jpg",
+      "/images/editorial/pexels-30070071.jpg",
+      "/images/editorial/pexels-5325565.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/kids-black.svg"
+        "image": "/images/editorial/pexels-5893853.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/kids-ecru.svg"
+        "image": "/images/editorial/pexels-30070071.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/kids-espresso.svg"
+        "image": "/images/editorial/pexels-5325565.jpg"
       }
     ],
     "sizes": [
@@ -16995,25 +16995,25 @@
     "brandName": "ESSENTIALS LAB",
     "gender": "kids",
     "images": [
-      "/images/products/kids-espresso.svg",
-      "/images/products/kids-slate.svg",
-      "/images/products/kids-camel.svg"
+      "/images/editorial/pexels-30070071.jpg",
+      "/images/editorial/pexels-5325565.jpg",
+      "/images/editorial/pexels-5325586.jpg"
     ],
     "colors": [
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/kids-espresso.svg"
+        "image": "/images/editorial/pexels-30070071.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/kids-slate.svg"
+        "image": "/images/editorial/pexels-5325565.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/kids-camel.svg"
+        "image": "/images/editorial/pexels-5325586.jpg"
       }
     ],
     "sizes": [
@@ -17142,25 +17142,25 @@
     "brandName": "ZARÉ STUDIO",
     "gender": "kids",
     "images": [
-      "/images/products/kids-camel.svg",
-      "/images/products/kids-black.svg",
-      "/images/products/kids-ecru.svg"
+      "/images/editorial/pexels-5325565.jpg",
+      "/images/editorial/pexels-5325586.jpg",
+      "/images/editorial/kids.jpg"
     ],
     "colors": [
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/kids-camel.svg"
+        "image": "/images/editorial/pexels-5325565.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/kids-black.svg"
+        "image": "/images/editorial/pexels-5325586.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/kids-ecru.svg"
+        "image": "/images/editorial/kids.jpg"
       }
     ],
     "sizes": [
@@ -17289,25 +17289,25 @@
     "brandName": "ATELIER NOIR",
     "gender": "kids",
     "images": [
-      "/images/products/kids-ecru.svg",
-      "/images/products/kids-espresso.svg",
-      "/images/products/kids-slate.svg"
+      "/images/editorial/pexels-5325586.jpg",
+      "/images/editorial/kids.jpg",
+      "/images/editorial/pexels-6261878.jpg"
     ],
     "colors": [
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/kids-ecru.svg"
+        "image": "/images/editorial/pexels-5325586.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/kids-espresso.svg"
+        "image": "/images/editorial/kids.jpg"
       },
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/kids-slate.svg"
+        "image": "/images/editorial/pexels-6261878.jpg"
       }
     ],
     "sizes": [
@@ -17436,25 +17436,25 @@
     "brandName": "SRPLS EDIT",
     "gender": "kids",
     "images": [
-      "/images/products/kids-slate.svg",
-      "/images/products/kids-camel.svg",
-      "/images/products/kids-black.svg"
+      "/images/editorial/kids.jpg",
+      "/images/editorial/pexels-6261878.jpg",
+      "/images/editorial/pexels-5893853.jpg"
     ],
     "colors": [
       {
         "name": "Antrasit Gri",
         "hex": "#4c5866",
-        "image": "/images/products/kids-slate.svg"
+        "image": "/images/editorial/kids.jpg"
       },
       {
         "name": "Deve Tüyü",
         "hex": "#b69066",
-        "image": "/images/products/kids-camel.svg"
+        "image": "/images/editorial/pexels-6261878.jpg"
       },
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/kids-black.svg"
+        "image": "/images/editorial/pexels-5893853.jpg"
       }
     ],
     "sizes": [
@@ -17585,25 +17585,25 @@
     "brandName": "LINEN ARCHIVE",
     "gender": "kids",
     "images": [
-      "/images/products/kids-black.svg",
-      "/images/products/kids-ecru.svg",
-      "/images/products/kids-espresso.svg"
+      "/images/editorial/pexels-6261878.jpg",
+      "/images/editorial/pexels-5893853.jpg",
+      "/images/editorial/pexels-30070071.jpg"
     ],
     "colors": [
       {
         "name": "Siyah",
         "hex": "#141414",
-        "image": "/images/products/kids-black.svg"
+        "image": "/images/editorial/pexels-6261878.jpg"
       },
       {
         "name": "Ekru",
         "hex": "#e4dfd3",
-        "image": "/images/products/kids-ecru.svg"
+        "image": "/images/editorial/pexels-5893853.jpg"
       },
       {
         "name": "Espresso Kahve",
         "hex": "#473328",
-        "image": "/images/products/kids-espresso.svg"
+        "image": "/images/editorial/pexels-30070071.jpg"
       }
     ],
     "sizes": [
