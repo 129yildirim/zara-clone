@@ -279,7 +279,11 @@ export const useAuthStore = defineStore('auth', {
         getDocs(query(collection($firebase.db, 'reviews'), where('uid', '==', uid))),
       ]);
       const storedProfile = profileSnap.exists() ? profileSnap.data() as UserProfile : undefined;
-      if (storedProfile && this.user) this.user = { ...this.user, ...storedProfile };
+      if (storedProfile && this.user) {
+        this.user = { ...this.user, ...storedProfile };
+      } else if (this.user) {
+        await setDoc(doc($firebase.db, 'users', uid), this.user, { merge: true });
+      }
       this.addresses = addrSnap.docs.map((d) => ({ ...(d.data() as Omit<Address, 'id'>), id: d.id }));
       this.orders = ordSnap.docs
         .map((d) => ({ ...(d.data() as Omit<Order, 'id'>), id: d.id }))
