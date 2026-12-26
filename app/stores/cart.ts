@@ -103,21 +103,12 @@ export const useCartStore = defineStore('cart', {
       const { $firebase } = useNuxtApp();
       if (!$firebase?.isConfigured || !$firebase.db) return;
 
-      try {
-        const ref = doc($firebase.db, 'carts', uid);
-        await setDoc(
-          ref,
-          {
-            uid,
-            items: this.items,
-            promoCode: this.promoCode,
-            updatedAt: new Date().toISOString(),
-          },
-          { merge: true },
-        );
-      } catch {
-        // Ignore offline/Firestore permission failures
-      }
+      await setDoc(doc($firebase.db, 'carts', uid), {
+        uid,
+        items: this.items,
+        promoCode: this.promoCode,
+        updatedAt: new Date().toISOString(),
+      }, { merge: true });
     },
 
     async loadFromFirestore(uid: string): Promise<void> {
@@ -125,27 +116,24 @@ export const useCartStore = defineStore('cart', {
       const { $firebase } = useNuxtApp();
       if (!$firebase?.isConfigured || !$firebase.db) return;
 
-      try {
-        const snap = await getDoc(doc($firebase.db, 'carts', uid));
-        if (snap.exists()) {
-          const data = snap.data() as { items?: CartItem[] };
-          if (Array.isArray(data.items) && data.items.length > 0 && this.items.length === 0) {
-            this.items = data.items;
-            this.persist();
-          }
-        }
-      } catch {
-        // Ignore Firestore read error
+      const snap = await getDoc(doc($firebase.db, 'carts', uid));
+      if (snap.exists()) {
+        const data = snap.data() as { items?: CartItem[]; promoCode?: string };
+        this.items = Array.isArray(data.items) ? data.items : [];
+        this.promoCode = data.promoCode ?? '';
+        this.promoDiscountRate = this.promoCode ? (PROMO_CODES[this.promoCode] ?? 0) : 0;
+      } else {
+        await this.syncWithFirestore(uid);
       }
     },
 
-    addItem(
+    async addItem(
       product: Product,
       colorName: string,
       size: ProductSize,
       quantity = 1,
       uid: string | null = null,
-    ): void {
+    ): Promise<void> {
       const color =
         product.colors.find((c) => c.name === colorName) ?? product.colors[0];
       const variant = product.variants.find(
@@ -175,26 +163,26 @@ export const useCartStore = defineStore('cart', {
         });
       }
 
-      this.persist();
-      void this.syncWithFirestore(uid);
+      if (uid) await this.syncWithFirestore(uid);
+      else this.persist();
     },
 
-    updateQuantity(itemId: string, quantity: number, uid: string | null = null): void {
+    async updateQuantity(itemId: string, quantity: number, uid: string | null = null): Promise<void> {
       const target = this.items.find((i) => i.id === itemId);
       if (!target) return;
       if (quantity <= 0) {
-        this.removeItem(itemId, uid);
+        await this.removeItem(itemId, uid);
         return;
       }
       target.quantity = Math.min(target.maxStock, quantity);
-      this.persist();
-      void this.syncWithFirestore(uid);
+      if (uid) await this.syncWithFirestore(uid);
+      else this.persist();
     },
 
-    removeItem(itemId: string, uid: string | null = null): void {
+    async removeItem(itemId: string, uid: string | null = null): Promise<void> {
       this.items = this.items.filter((i) => i.id !== itemId);
-      this.persist();
-      void this.syncWithFirestore(uid);
+      if (uid) await this.syncWithFirestore(uid);
+      else this.persist();
     },
 
     applyPromoCode(code: string): { valid: boolean; message: string } {
@@ -219,12 +207,12 @@ export const useCartStore = defineStore('cart', {
       this.shippingMethod = method;
     },
 
-    clearCart(uid: string | null = null): void {
+    async clearCart(uid: string | null = null): Promise<void> {
       this.items = [];
       this.promoCode = '';
       this.promoDiscountRate = 0;
-      this.persist();
-      void this.syncWithFirestore(uid);
+      if (uid) await this.syncWithFirestore(uid);
+      else this.persist();
     },
   },
 });

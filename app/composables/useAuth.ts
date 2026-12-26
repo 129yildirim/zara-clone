@@ -53,8 +53,8 @@ export function useAuth() {
     toast.info('Oturumunuz kapatıldı');
   }
 
-  function toggleFavorite(productId: string): boolean {
-    const added = favoritesStore.toggleFavorite(productId, authStore.uid);
+  async function toggleFavorite(productId: string): Promise<boolean> {
+    const added = await favoritesStore.toggleFavorite(productId, authStore.uid);
     toast.info(added ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı');
     return added;
   }

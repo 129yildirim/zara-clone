@@ -13,6 +13,7 @@ import {
   collection,
   deleteDoc,
   doc,
+  getDoc,
   getDocs,
   query,
   setDoc,
@@ -219,7 +220,11 @@ export const useAuthStore = defineStore('auth', {
               await cartStore.loadFromFirestore(fbUser.uid);
               await favoritesStore.loadFromFirestore(fbUser.uid);
             } else {
-              this.restoreDemoSession();
+              this.user = null;
+              this.addresses = [];
+              this.orders = [];
+              this.reviews = [...SEED_REVIEWS];
+              window.localStorage.removeItem(DEMO_SESSION_KEY);
             }
             await this.loadReviewsFromFirestore();
             this.initialized = true;
@@ -265,32 +270,21 @@ export const useAuthStore = defineStore('auth', {
     },
 
     async loadUserFirestoreData(uid: string): Promise<void> {
-      this.loadLocalUserData(uid);
       const { $firebase } = useNuxtApp();
       if (!$firebase?.isConfigured || !$firebase.db) return;
-
-      try {
-        const addrSnap = await getDocs(
-          query(collection($firebase.db, 'addresses'), where('uid', '==', uid)),
-        );
-        if (!addrSnap.empty) {
-          this.addresses = addrSnap.docs.map((d) => ({
-            ...(d.data() as Omit<Address, 'id'>),
-            id: d.id,
-          }));
-        }
-
-        const ordSnap = await getDocs(
-          query(collection($firebase.db, 'orders'), where('uid', '==', uid)),
-        );
-        if (!ordSnap.empty) {
-          this.orders = ordSnap.docs
-            .map((d) => ({ ...(d.data() as Omit<Order, 'id'>), id: d.id }))
-            .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
-        }
-      } catch {
-        // Fall back to local cache
-      }
+      const [profileSnap, addrSnap, ordSnap, reviewSnap] = await Promise.all([
+        getDoc(doc($firebase.db, 'users', uid)),
+        getDocs(query(collection($firebase.db, 'addresses'), where('uid', '==', uid))),
+        getDocs(query(collection($firebase.db, 'orders'), where('uid', '==', uid))),
+        getDocs(query(collection($firebase.db, 'reviews'), where('uid', '==', uid))),
+      ]);
+      const storedProfile = profileSnap.exists() ? profileSnap.data() as UserProfile : undefined;
+      if (storedProfile && this.user) this.user = { ...this.user, ...storedProfile };
+      this.addresses = addrSnap.docs.map((d) => ({ ...(d.data() as Omit<Address, 'id'>), id: d.id }));
+      this.orders = ordSnap.docs
+        .map((d) => ({ ...(d.data() as Omit<Order, 'id'>), id: d.id }))
+        .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+      this.reviews = [...SEED_REVIEWS, ...reviewSnap.docs.map((d) => ({ ...(d.data() as Omit<Review, 'id'>), id: d.id }))];
     },
 
     async loginWithEmail(email: string, password: string): Promise<void> {
@@ -462,11 +456,7 @@ export const useAuthStore = defineStore('auth', {
       }
       const { $firebase } = useNuxtApp();
       if ($firebase?.isConfigured && $firebase.db) {
-        try {
-          await setDoc(doc($firebase.db, 'users', this.user.uid), this.user, { merge: true });
-        } catch {
-          // Ignore offline failure
-        }
+        await setDoc(doc($firebase.db, 'users', this.user.uid), this.user, { merge: true });
       }
     },
 
@@ -485,16 +475,10 @@ export const useAuthStore = defineStore('auth', {
           }
           return a;
         });
-        this.persistLocalAddresses();
-
         const { $firebase } = useNuxtApp();
         if ($firebase?.isConfigured && $firebase.db) {
-          try {
-            await updateDoc(doc($firebase.db, 'addresses', existingId), { ...payload });
-          } catch {
-            // Ignore offline failure
-          }
-        }
+          await updateDoc(doc($firebase.db, 'addresses', existingId), { ...payload });
+        } else this.persistLocalAddresses();
         return updated ?? this.addresses[0]!;
       }
 
@@ -508,31 +492,21 @@ export const useAuthStore = defineStore('auth', {
 
       const { $firebase } = useNuxtApp();
       if ($firebase?.isConfigured && $firebase.db) {
-        try {
-          const ref = await addDoc(collection($firebase.db, 'addresses'), newAddress);
-          newAddress.id = ref.id;
-        } catch {
-          // Keep generated local id
-        }
-      }
+        const ref = await addDoc(collection($firebase.db, 'addresses'), newAddress);
+        newAddress.id = ref.id;
+      } else this.persistLocalAddresses();
 
       this.addresses = [newAddress, ...this.addresses];
-      this.persistLocalAddresses();
       return newAddress;
     },
 
     async deleteAddress(addressId: string): Promise<void> {
-      this.addresses = this.addresses.filter((a) => a.id !== addressId);
-      this.persistLocalAddresses();
-
       const { $firebase } = useNuxtApp();
       if ($firebase?.isConfigured && $firebase.db) {
-        try {
-          await deleteDoc(doc($firebase.db, 'addresses', addressId));
-        } catch {
-          // Ignore offline failure
-        }
+        await deleteDoc(doc($firebase.db, 'addresses', addressId));
       }
+      this.addresses = this.addresses.filter((a) => a.id !== addressId);
+      if (!$firebase?.isConfigured) this.persistLocalAddresses();
     },
 
     async createOrder(orderPayload: Omit<Order, 'id' | 'orderNumber' | 'uid' | 'status' | 'createdAt' | 'estimatedDelivery'>): Promise<Order> {
@@ -551,16 +525,11 @@ export const useAuthStore = defineStore('auth', {
 
       const { $firebase } = useNuxtApp();
       if ($firebase?.isConfigured && $firebase.db && this.user) {
-        try {
-          const ref = await addDoc(collection($firebase.db, 'orders'), order);
-          order.id = ref.id;
-        } catch {
-          // Keep generated id
-        }
-      }
+        const ref = await addDoc(collection($firebase.db, 'orders'), order);
+        order.id = ref.id;
+      } else this.persistLocalOrders();
 
       this.orders = [order, ...this.orders];
-      this.persistLocalOrders();
       return order;
     },
 
@@ -593,16 +562,11 @@ export const useAuthStore = defineStore('auth', {
 
       const { $firebase } = useNuxtApp();
       if ($firebase?.isConfigured && $firebase.db && this.user) {
-        try {
-          const ref = await addDoc(collection($firebase.db, 'reviews'), review);
-          review.id = ref.id;
-        } catch {
-          // Keep local id
-        }
-      }
+        const ref = await addDoc(collection($firebase.db, 'reviews'), review);
+        review.id = ref.id;
+      } else this.persistLocalReviews();
 
       this.reviews = [review, ...this.reviews];
-      this.persistLocalReviews();
       return review;
     },
   },

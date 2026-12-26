@@ -12,26 +12,26 @@ export function useCart() {
 
   const { items, promoCode, shippingMethod, itemCount, isEmpty, summary } = storeToRefs(cartStore);
 
-  function addToCart(
+  async function addToCart(
     product: Product,
     colorName: string,
     size: ProductSize,
     quantity = 1,
     openDrawer = true,
-  ): void {
-    cartStore.addItem(product, colorName, size, quantity, authStore.uid);
+  ): Promise<void> {
+    await cartStore.addItem(product, colorName, size, quantity, authStore.uid);
     toast.success('Sepete eklendi', `${product.title} (${size})`);
     if (openDrawer) {
       uiStore.openMiniCart();
     }
   }
 
-  function updateItemQuantity(itemId: string, quantity: number): void {
-    cartStore.updateQuantity(itemId, quantity, authStore.uid);
+  async function updateItemQuantity(itemId: string, quantity: number): Promise<void> {
+    await cartStore.updateQuantity(itemId, quantity, authStore.uid);
   }
 
-  function removeFromCart(itemId: string): void {
-    cartStore.removeItem(itemId, authStore.uid);
+  async function removeFromCart(itemId: string): Promise<void> {
+    await cartStore.removeItem(itemId, authStore.uid);
     toast.info('Ürün sepetten çıkarıldı');
   }
 
@@ -49,8 +49,8 @@ export function useCart() {
     cartStore.setShippingMethod(method);
   }
 
-  function clearAll(): void {
-    cartStore.clearCart(authStore.uid);
+  async function clearAll(): Promise<void> {
+    await cartStore.clearCart(authStore.uid);
   }
 
   return {

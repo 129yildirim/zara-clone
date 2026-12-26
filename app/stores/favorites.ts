@@ -52,19 +52,11 @@ export const useFavoritesStore = defineStore('favorites', {
       const { $firebase } = useNuxtApp();
       if (!$firebase?.isConfigured || !$firebase.db) return;
 
-      try {
-        await setDoc(
-          doc($firebase.db, 'favorites', uid),
-          {
-            uid,
-            productIds: this.favoriteIds,
-            updatedAt: new Date().toISOString(),
-          },
-          { merge: true },
-        );
-      } catch {
-        // Ignore offline errors
-      }
+      await setDoc(doc($firebase.db, 'favorites', uid), {
+        uid,
+        productIds: this.favoriteIds,
+        updatedAt: new Date().toISOString(),
+      }, { merge: true });
     },
 
     async loadFromFirestore(uid: string): Promise<void> {
@@ -72,22 +64,16 @@ export const useFavoritesStore = defineStore('favorites', {
       const { $firebase } = useNuxtApp();
       if (!$firebase?.isConfigured || !$firebase.db) return;
 
-      try {
-        const snap = await getDoc(doc($firebase.db, 'favorites', uid));
-        if (snap.exists()) {
-          const data = snap.data() as { productIds?: string[] };
-          if (Array.isArray(data.productIds)) {
-            const merged = new Set([...this.favoriteIds, ...data.productIds]);
-            this.favoriteIds = Array.from(merged);
-            this.persist();
-          }
-        }
-      } catch {
-        // Ignore Firestore errors
+      const snap = await getDoc(doc($firebase.db, 'favorites', uid));
+      if (snap.exists()) {
+        const data = snap.data() as { productIds?: string[] };
+        this.favoriteIds = Array.isArray(data.productIds) ? data.productIds : [];
+      } else {
+        await this.syncWithFirestore(uid);
       }
     },
 
-    toggleFavorite(productId: string, uid: string | null = null): boolean {
+    async toggleFavorite(productId: string, uid: string | null = null): Promise<boolean> {
       const exists = this.favoriteIds.includes(productId);
       if (exists) {
         this.favoriteIds = this.favoriteIds.filter((id) => id !== productId);
@@ -95,8 +81,8 @@ export const useFavoritesStore = defineStore('favorites', {
       } else {
         this.favoriteIds = [productId, ...this.favoriteIds];
       }
-      this.persist();
-      void this.syncWithFirestore(uid);
+      if (uid) await this.syncWithFirestore(uid);
+      else this.persist();
       return !exists;
     },
 
